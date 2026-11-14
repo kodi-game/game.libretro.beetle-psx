@@ -539,7 +539,7 @@ msgstr "Visa OSD-meddelanden genererade av kärnan."
 
 msgctxt "#30143"
 msgid "Input"
-msgstr "Indata"
+msgstr "Inmatning"
 
 msgctxt "#30144"
 msgid "Change light gun, mouse and neGcon settings."
