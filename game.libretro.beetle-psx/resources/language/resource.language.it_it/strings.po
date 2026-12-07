@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.beetle-psx\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2019-08-24 22:21i\n"
-"PO-Revision-Date: 2026-10-21 08:02+0000\n"
+"PO-Revision-Date: 2026-12-07 11:07+0000\n"
 "Last-Translator: Automatic translation add-on <noreply-addon-autotranslate@weblate.org>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-beetle-psx/it_it/>\n"
 "Language: it_it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.10.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 msgctxt "Addon Summary"
 msgid "Sony - PlayStation (Beetle PSX)"
@@ -35,15 +35,15 @@ msgstr "Schema di dithering"
 
 msgctxt "#30004"
 msgid "Display Internal FPS"
-msgstr "Visualizza Contatore FPS Interno"
+msgstr "Mostra FPS interni"
 
 msgctxt "#30005"
 msgid "Analog Self-Calibration"
-msgstr "Auto-Calibrazione Analogici"
+msgstr "Autocalibrazione degli analogici"
 
 msgctxt "#30007"
 msgid "DualShock Analog Mode Combo"
-msgstr "Modalità Comibinata DualShock Analogico"
+msgstr "Combinazione modalità analogica DualShock"
 
 msgctxt "#30008"
 msgid "DualShock Analog Mode Combo Hold Delay"
@@ -51,7 +51,7 @@ msgstr "Tempo di attesa per la combinazione della Modalità Dualshock Analogica"
 
 msgctxt "#30011"
 msgid "Gun Input Mode"
-msgstr "Modalità Input Pistola"
+msgstr "Modalità di input della pistola"
 
 msgctxt "#30012"
 msgid "Gun Cursor"
@@ -59,7 +59,7 @@ msgstr "Cursore Pistola"
 
 msgctxt "#30015"
 msgid "Mouse Sensitivity"
-msgstr "Sensibilità Mouse"
+msgstr "Sensibilità del mouse"
 
 msgctxt "#30016"
 msgid "neGcon Twist Response"
@@ -67,19 +67,19 @@ msgstr "risposta della torsione neGcon"
 
 msgctxt "#30017"
 msgid "neGcon Twist Deadzone"
-msgstr "zona morta della torsione del neGcon"
+msgstr "Zona morta della torsione neGcon"
 
 msgctxt "#30023"
 msgid "PGXP Operation Mode"
-msgstr "Modalità Operazione PGXP"
+msgstr "Modalità operativa PGXP"
 
 msgctxt "#30024"
 msgid "PGXP 2D Geometry Tolerance"
-msgstr "Tolerancia de geometría PGXP 2D"
+msgstr "Tolleranza geometria 2D PGXP"
 
 msgctxt "#30025"
 msgid "PGXP Primitive Culling"
-msgstr "Eliminación primitiva de PGXP"
+msgstr "Eliminazione primitive PGXP"
 
 msgctxt "#30026"
 msgid "Line-to-Quad Hack"
@@ -91,7 +91,7 @@ msgstr "Hack Modalità Widescreen"
 
 msgctxt "#30028"
 msgid "Widescreen Mode Hack Aspect Ratio"
-msgstr "Rapporto Dimensioni dell'Hack per Modalità Widescreen"
+msgstr "Proporzioni Hack modalità widescreen"
 
 msgctxt "#30029"
 msgid "CPU Frequency Scaling (Overclock)"
@@ -123,19 +123,19 @@ msgstr "Campioni SPU Dynarec"
 
 msgctxt "#30037"
 msgid "Core-Reported FPS Timing"
-msgstr "Sincronizzazione FPS segnalata dal core"
+msgstr "Tempistica FPS segnalata dal core"
 
 msgctxt "#30039"
 msgid "Crop Overscan"
-msgstr "Taglia Overscan Orizzontale"
+msgstr "Ritaglia overscan"
 
 msgctxt "#30040"
 msgid "Additional Cropping"
-msgstr "Tagli Addizionali"
+msgstr "Ritaglio aggiuntivo"
 
 msgctxt "#30041"
 msgid "Offset Cropped Image"
-msgstr "Offset Immagine Tagliata"
+msgstr "Offset immagine ritagliata"
 
 msgctxt "#30042"
 msgid "GPU Rasterizer Overclock"
@@ -143,23 +143,23 @@ msgstr "Overclock Rasterizzatore GPU"
 
 msgctxt "#30043"
 msgid "Core Aspect Ratio"
-msgstr "Rapporto d'aspetto Core"
+msgstr "Proporzioni del core"
 
 msgctxt "#30044"
 msgid "Initial Scan Line - NTSC"
-msgstr "Linea Iniziale Di Scansione - NTSC"
+msgstr "Scanline iniziale - NTSC"
 
 msgctxt "#30045"
 msgid "Last Scan Line - NTSC"
-msgstr "Ultima Linea Di Scansione - NTSC"
+msgstr "Ultima scanline - NTSC"
 
 msgctxt "#30046"
 msgid "Initial Scan Line - PAL"
-msgstr "Linea Iniziale Di Scansione - Pal"
+msgstr "Scanline iniziale - PAL"
 
 msgctxt "#30047"
 msgid "Last Scan Line - PAL"
-msgstr "Ultima Linea Di Scansione - Pal"
+msgstr "Ultima scanline - PAL"
 
 msgctxt "#30049"
 msgid "CD Loading Speed"
@@ -171,11 +171,11 @@ msgstr "Abilita Modalità Toggle Dualshock Analogico"
 
 msgctxt "#30051"
 msgid "Display OSD Messages"
-msgstr "Visualizza Messaggi OSD"
+msgstr "Mostra messaggi OSD"
 
 msgctxt "#30052"
 msgid "Deinterlace Method"
-msgstr "Metodo Deinterlacciamento"
+msgstr "Metodo di deinterlacciamento"
 
 msgctxt "#30053"
 msgid "CD Access Method"
@@ -219,7 +219,7 @@ msgstr "Indice Ingresso Memory Card 1"
 
 msgctxt "#30063"
 msgid "Memory Card Slot 2 Index"
-msgstr "Indice slot 2 scheda di memoria"
+msgstr "Indice slot 2 della memory card"
 
 msgctxt "#30064"
 msgid "Frame Duping"
@@ -231,11 +231,11 @@ msgstr "Sostituzione sincronizzazione video PAL"
 
 msgctxt "#30066"
 msgid "System Region"
-msgstr "Regione Di Sistema"
+msgstr "Regione di sistema"
 
 msgctxt "#30067"
 msgid "PGXP Perspective Correct Texturing"
-msgstr "Prospettiva Texturing Corretta PGXP"
+msgstr "Texturing PGXP corretto in prospettiva"
 
 msgctxt "#30068"
 msgid "SPU Silent Voice Optimization"
@@ -243,11 +243,11 @@ msgstr "Ottimizzazione voce silenziosa SPU"
 
 msgctxt "#30069"
 msgid "Dynarec Cycles Per Instruction"
-msgstr "Cicli Dynarec secondo istruzioni"
+msgstr "Cicli Dynarec per istruzione"
 
 msgctxt "#30070"
 msgid "Dynarec SP GP Hit RAM Optimization"
-msgstr "Ottimizzazione RAM di Dynarec SP GP Hit"
+msgstr "Ottimizzazione Dynarec per accessi RAM con SP/GP"
 
 msgctxt "#30071"
 msgid "System"
@@ -259,7 +259,7 @@ msgstr "Cambia sistema e opzioni di overclocking."
 
 msgctxt "#30073"
 msgid "Overclock (or underclock) the emulated PSX CPU. Overclocking can eliminate slowdown and improve frame rates in certain games at the expense of increased performance requirements. Note that some games have an internal frame rate limiter and may not benefit from overclocking. May cause certain effects to animate faster than intended in some titles when overclocked."
-msgstr "Overclock (o underclock) della CPU PSX emulata. Overclocking può eliminare il rallentamento e migliorare i frame rate in alcuni giochi a scapito di maggiori requisiti di prestazioni. Si noti che alcuni giochi hanno un limitatore interno di frame rate e potrebbero non beneficiare di overclocking. Può causare determinati effetti ad animarsi più velocemente di quanto previsto in alcuni titoli quando sovraorologiato."
+msgstr "Overclock (o underclock) della CPU PSX emulata. L'overclock può eliminare i rallentamenti e migliorare il frame rate in alcuni giochi, a scapito di maggiori requisiti di prestazioni. Alcuni giochi hanno un limitatore di frame rate interno e potrebbero non trarne beneficio. In alcuni titoli, in overclock, certi effetti possono animarsi più velocemente del previsto."
 
 msgctxt "#30074"
 msgid "100% (Native)"
@@ -275,11 +275,11 @@ msgstr "1x (Nativo)"
 
 msgctxt "#30077"
 msgid "Lower all emulated GTE (CPU coprocessor for 3D graphics) operations to a constant one-cycle latency. For games that make heavy use of the GTE, this can greatly improve frame rate and frame time stability."
-msgstr "Abbassa tutte le operazioni GTE emulate (CPU coprocessore per grafica 3D) ad una latenza costante di un ciclo. Per i giochi che fanno uso pesante del GTE, questo può migliorare notevolmente il frame rate e la stabilità del tempo del telaio."
+msgstr "Abbassa tutte le operazioni GTE emulate (coprocessore della CPU per la grafica 3D) a una latenza costante di un ciclo. Per i giochi che usano intensamente il GTE, questo può migliorare notevolmente il frame rate e la stabilità del frame time."
 
 msgctxt "#30078"
 msgid "'Synchronous' mimics original hardware. 'Asynchronous' can reduce stuttering on devices with slow storage. 'Pre-Cache' loads the entire disk image into memory when launching content, which may improve in-game loading times at the cost of an initial delay at startup. 'Pre-Cache' may cause issues on systems with low RAM, and will fall back to 'Synchronous' for physical media. Restart required."
-msgstr "Decide come leggere i dati dalle immagini disco del contenuto. 'Sincrono' imita l'hardware originale, mentre 'Asincrono' riduce lo stuttering nei dispositivi con lettura dati lenta. 'Pre-Cache' carica l'intera immagine disco in memoria quando si avvia il contenuto, e può ridurre i tempi di caricamento in-game a costo di un avvio più lento. 'Pre-Cache' può causare problemi su dispositivi con poca memoria RAM, e ricade su 'Sincrono' per giochi fisici. È necessario il riavvio."
+msgstr "'Sincrono' imita l'hardware originale. 'Asincrono' può ridurre lo stuttering sui dispositivi con archiviazione lenta. 'Precache' carica l'intera immagine disco in memoria all'avvio del contenuto, il che può migliorare i tempi di caricamento nel gioco a costo di un ritardo iniziale all'avvio. 'Precache' può causare problemi su sistemi con poca RAM e ripiega su 'Sincrono' per i supporti fisici. Richiede il riavvio."
 
 msgctxt "#30079"
 msgid "Synchronous"
@@ -291,7 +291,7 @@ msgstr "Asincrono"
 
 msgctxt "#30081"
 msgid "Pre-Cache"
-msgstr ""
+msgstr "Precache"
 
 msgctxt "#30082"
 msgid "Values higher than '2x (Native)' can greatly reduce in-game loading times, but may introduce timing errors. Some games may not function properly above a certain value."
@@ -303,7 +303,7 @@ msgstr "2x (Nativo)"
 
 msgctxt "#30084"
 msgid "Skip the PlayStation BIOS boot animation normally displayed when loading content. Note: Enabling this causes compatibility issues with a number of games (PAL copy protected games, Saga Frontier, etc.)."
-msgstr "Salta l'animazione di avvio del BIOS di PlayStation normalmente visualizzata durante il caricamento del contenuto. Nota: Abilitare questo causa problemi di compatibilità con un certo numero di giochi (PAL copia giochi protetti, Saga Frontier, ecc.)."
+msgstr "Salta l'animazione di avvio del BIOS di PlayStation normalmente visualizzata durante il caricamento del contenuto. Nota: abilitarlo causa problemi di compatibilità con diversi giochi (giochi PAL con protezione anticopia, Saga Frontier, ecc.)."
 
 msgctxt "#30085"
 msgid "Override the standard region specific BIOS with a region-free one if found. Restart required."
@@ -311,19 +311,19 @@ msgstr "Sovrascrive il BIOS specifico della regione standard con uno senza regio
 
 msgctxt "#30086"
 msgid "PSP PS1 BIOS"
-msgstr ""
+msgstr "BIOS PS1 di PSP"
 
 msgctxt "#30087"
 msgid "PS3 PS1 BIOS"
-msgstr ""
+msgstr "BIOS PS1 di PS3"
 
 msgctxt "#30088"
 msgid "OpenBIOS"
-msgstr ""
+msgstr "OpenBIOS"
 
 msgctxt "#30089"
 msgid "Sets the fallback region used when content cannot be auto-detected (e.g. raw PS-X EXE files). Disc-based games still use the region embedded on the disc. Restart required."
-msgstr ""
+msgstr "Imposta la regione di ripiego usata quando il contenuto non può essere rilevato automaticamente (ad es. file PS-X EXE grezzi). I giochi su disco usano comunque la regione incorporata nel disco. Richiede il riavvio."
 
 msgctxt "#30090"
 msgid "Auto"
@@ -331,15 +331,15 @@ msgstr "Auto"
 
 msgctxt "#30091"
 msgid "NTSC-J (Japan)"
-msgstr ""
+msgstr "NTSC-J (Giappone)"
 
 msgctxt "#30092"
 msgid "NTSC-U (North America)"
-msgstr ""
+msgstr "NTSC-U (Nord America)"
 
 msgctxt "#30093"
 msgid "PAL (Europe)"
-msgstr ""
+msgstr "PAL (Europa)"
 
 msgctxt "#30094"
 msgid "Video"
@@ -355,31 +355,31 @@ msgstr "Risoluzioni maggiori di '1x (Nativo)' migliorano la fedeltà dei modelli
 
 msgctxt "#30097"
 msgid "'1x (Native)' emulates native low resolution dithering used by original hardware to smooth out color banding artifacts visible at native color depth. 'Internal Resolution' scales dithering granularity to the configured internal resolution for cleaner results. Recommended to be disabled when running at 32 bpp color depth. Note: On Vulkan, enabling this will force downsampling to native color depth, while disabling will automatically enable output at higher color depth."
-msgstr ""
+msgstr "'1x (nativo)' emula il dithering a bassa risoluzione nativa usato dall'hardware originale per attenuare gli artefatti di banding visibili alla profondità di colore nativa. 'Risoluzione interna' adatta la granularità del dithering alla risoluzione interna configurata, per risultati più puliti. Si consiglia di disabilitarlo quando si usa una profondità di colore a 32 bpp. Nota: con Vulkan, abilitarlo forza il downsampling alla profondità di colore nativa, mentre disabilitarlo attiva automaticamente l'output a una profondità di colore maggiore."
 
 msgctxt "#30098"
 msgid "Internal Resolution"
-msgstr "Risoluzione Interna"
+msgstr "Risoluzione interna"
 
 msgctxt "#30099"
 msgid "Automatic Toggling allows the core to switch between progressive and interlaced rates."
-msgstr ""
+msgstr "La commutazione automatica consente al core di passare dalla frequenza progressiva a quella interlacciata e viceversa."
 
 msgctxt "#30100"
 msgid "Automatic Toggling"
-msgstr ""
+msgstr "Commutazione automatica"
 
 msgctxt "#30101"
 msgid "Force Progressive Rate"
-msgstr ""
+msgstr "Forza frequenza progressiva"
 
 msgctxt "#30102"
 msgid "Force Interlaced Rate"
-msgstr "Forza Tasso Interlacciato"
+msgstr "Forza frequenza interlacciata"
 
 msgctxt "#30103"
 msgid "'Weave' shows both fields on the same frame for full high resolution still image, 'Bob' sacrificies resolution clarity for motion clarity. 'Bob (Offset)' is Bob with the current field doubled into the full surface height with a one-line offset between fields, preserving the libretro output resolution while keeping Bob-style smooth motion. 'FastMAD (Motion Adaptive)' weaves still pixels and vertically-interpolates moving pixels per-pixel, full output height with neither weave's comb on motion nor bob's halved resolution. 'Off' makes the software renderer match the hardware (Vulkan/OpenGL) renderer behaviour by rasterising to all VRAM lines every frame and deferring scanout to the end of the frame, eliminating comb-on-motion in interlaced games. Note: programs that DMA to VRAM during scanout (some demos using >512-line PAL framebuffer-wrap tricks), or that update moving sprites via CPU-to-VRAM image transfers tied to the displayed field (e.g. Pro Pinball), may show stale rows or sprite ghosting under 'Off'; use 'Weave', 'Bob', 'Bob (Offset)', or 'FastMAD' for those."
-msgstr ""
+msgstr "'Intreccio' mostra entrambi i campi nello stesso fotogramma per un'immagine ferma ad alta risoluzione completa, 'Bob' sacrifica la nitidezza della risoluzione a favore della fluidità del movimento. 'Bob (offset)' è Bob con il campo corrente raddoppiato fino all'altezza intera della superficie, con uno scarto di una riga tra i campi, mantenendo la risoluzione di uscita di libretro e il movimento fluido tipico di Bob. 'FastMAD (adattivo al movimento)' intreccia i pixel fermi e interpola verticalmente i pixel in movimento pixel per pixel, a piena altezza di uscita, senza l'effetto pettine dell'intreccio durante il movimento né la risoluzione dimezzata di Bob. 'Disattivato' fa sì che il renderer software si comporti come il renderer hardware (Vulkan/OpenGL), rasterizzando tutte le linee della VRAM a ogni fotogramma e rimandando la scansione alla fine del fotogramma, eliminando l'effetto pettine in movimento nei giochi interlacciati. Nota: i programmi che eseguono DMA verso la VRAM durante la scansione (alcune demo che usano trucchi di wrap del framebuffer PAL oltre 512 linee), o che aggiornano gli sprite in movimento tramite trasferimenti di immagini da CPU a VRAM legati al campo visualizzato (ad es. Pro Pinball), con 'Disattivato' possono mostrare righe non aggiornate o effetto fantasma sugli sprite; per questi usa 'Intreccio', 'Bob', 'Bob (offset)' o 'FastMAD'."
 
 msgctxt "#30104"
 msgid "Weave"
@@ -387,31 +387,31 @@ msgstr "Intreccio"
 
 msgctxt "#30105"
 msgid "Bob"
-msgstr ""
+msgstr "Bob"
 
 msgctxt "#30106"
 msgid "Bob (Offset)"
-msgstr ""
+msgstr "Bob (offset)"
 
 msgctxt "#30107"
 msgid "FastMAD (Motion Adaptive)"
-msgstr ""
+msgstr "FastMAD (adattivo al movimento)"
 
 msgctxt "#30108"
 msgid "Off"
-msgstr ""
+msgstr "Disattivato"
 
 msgctxt "#30109"
 msgid "Repeat the previous frame if the core has nothing new to display."
-msgstr ""
+msgstr "Ripete il fotogramma precedente se il core non ha nulla di nuovo da mostrare."
 
 msgctxt "#30110"
 msgid "Due to different standards, PAL games often appear slowed down compared to the American or Japanese NTSC releases. This option can be used to override PAL timings in order to attempt to run these games with the NTSC framerate."
-msgstr ""
+msgstr "A causa degli standard diversi, i giochi PAL spesso appaiono rallentati rispetto alle versioni NTSC americane o giapponesi. Questa opzione permette di sostituire le temporizzazioni PAL per provare a eseguire questi giochi con il framerate NTSC."
 
 msgctxt "#30111"
 msgid "This setting is ignored when the Widescreen Mode Hack or Display Full VRAM options are enabled."
-msgstr ""
+msgstr "Questa impostazione viene ignorata quando sono abilitate le opzioni 'Hack modalità widescreen' o 'Mostra VRAM completa (debug)'."
 
 msgctxt "#30112"
 msgid "Corrected"
@@ -419,7 +419,7 @@ msgstr "Corretto"
 
 msgctxt "#30113"
 msgid "Uncorrected"
-msgstr "Non Corretto"
+msgstr "Non corretto"
 
 msgctxt "#30114"
 msgid "Force 4:3"
@@ -431,15 +431,15 @@ msgstr "Forza NTSC"
 
 msgctxt "#30116"
 msgid "Force 16:9"
-msgstr ""
+msgstr "Forza 16:9"
 
 msgctxt "#30117"
 msgid "Full native image or no borders."
-msgstr ""
+msgstr "Immagine nativa completa o nessun bordo."
 
 msgctxt "#30118"
 msgid "Disabled"
-msgstr ""
+msgstr "Disattivato"
 
 msgctxt "#30119"
 msgid "Horizontal"
@@ -447,11 +447,11 @@ msgstr "Orizzontale"
 
 msgctxt "#30120"
 msgid "Horizontal + Vertical"
-msgstr ""
+msgstr "Orizzontale + verticale"
 
 msgctxt "#30121"
 msgid "Reduce the width of the cropped image by the specified number of pixels."
-msgstr ""
+msgstr "Riduce la larghezza dell'immagine ritagliata del numero di pixel specificato."
 
 msgctxt "#30122"
 msgid "0"
@@ -459,19 +459,19 @@ msgstr "0"
 
 msgctxt "#30123"
 msgid "Offset horizontally to the right (positive) or left (negative) by the specified number of pixels. May be used to correct alignment issues. Only supported by the software renderer."
-msgstr ""
+msgstr "Sposta orizzontalmente a destra (positivo) o a sinistra (negativo) del numero di pixel specificato. Può servire a correggere problemi di allineamento. Supportato solo dal renderer software."
 
 msgctxt "#30124"
 msgid "First displayed scan line when running NTSC content. Values greater than zero will reduce the height of output images by cropping pixels from the topmost edge. May be used to counteract letterboxing."
-msgstr ""
+msgstr "Prima scanline visualizzata con contenuti NTSC. Valori superiori a zero riducono l'altezza delle immagini in uscita ritagliando pixel dal bordo superiore. Può servire a contrastare il letterboxing."
 
 msgctxt "#30125"
 msgid "0 (Default)"
-msgstr ""
+msgstr "0 (predefinito)"
 
 msgctxt "#30126"
 msgid "Last displayed scan line when running NTSC content. Values less than 239 will reduce the height of output images by cropping pixels from the bottommost edge. May be used to counteract letterboxing."
-msgstr ""
+msgstr "Ultima scanline visualizzata con contenuti NTSC. Valori inferiori a 239 riducono l'altezza delle immagini in uscita ritagliando pixel dal bordo inferiore. Può servire a contrastare il letterboxing."
 
 msgctxt "#30127"
 msgid "239 (Default)"
@@ -479,11 +479,11 @@ msgstr "239 (Predefinito)"
 
 msgctxt "#30128"
 msgid "First displayed scan line when running PAL content. Values greater than zero will reduce the height of output images by cropping pixels from the topmost edge. May be used to counteract letterboxing."
-msgstr ""
+msgstr "Prima scanline visualizzata con contenuti PAL. Valori superiori a zero riducono l'altezza delle immagini in uscita ritagliando pixel dal bordo superiore. Può servire a contrastare il letterboxing."
 
 msgctxt "#30129"
 msgid "Last displayed scan line when running PAL content. Values below 287 will reduce the height of output images by cropping pixels from the bottommost edge. May be used to counteract letterboxing."
-msgstr ""
+msgstr "Ultima scanline visualizzata con contenuti PAL. Valori inferiori a 287 riducono l'altezza delle immagini in uscita ritagliando pixel dal bordo inferiore. Può servire a contrastare il letterboxing."
 
 msgctxt "#30130"
 msgid "287 (Default)"
@@ -495,11 +495,11 @@ msgstr "Pgxp (Precision Geometry Transform Pipeline)"
 
 msgctxt "#30132"
 msgid "These options control enhancements which can improve graphics compared to the original console. PGXP can get rid of warping textures and Z-fighting issues."
-msgstr "Queste opzioni controllano i miglioramenti che possono migliorare la grafica rispetto alla console originale. PGXP può sbarazzarsi di texture di deformazione e problemi di combattimento Z."
+msgstr "Queste opzioni controllano i miglioramenti che possono migliorare la grafica rispetto alla console originale. PGXP può eliminare la deformazione delle texture e i problemi di z-fighting."
 
 msgctxt "#30133"
 msgid "Render 3D objects with subpixel precision, minimizing distortion and jitter of 3D objects seen on original hardware due to the usage of fixed point vertex coordinates. 'Memory Only' mode has minimal compatibility issues and is recommended for general use. 'Memory + CPU (Buggy)' mode can reduce jitter even further but has high performance requirements and may cause various geometry errors."
-msgstr ""
+msgstr "Renderizza gli oggetti 3D con precisione subpixel, riducendo al minimo la distorsione e il jitter degli oggetti 3D visibili sull'hardware originale per l'uso di coordinate dei vertici a virgola fissa. La modalità 'Solo memoria' ha problemi di compatibilità minimi ed è consigliata per l'uso generale. La modalità 'Memoria + CPU (con bug)' può ridurre ulteriormente il jitter ma ha requisiti di prestazioni elevati e può causare vari errori di geometria."
 
 msgctxt "#30134"
 msgid "Memory Only"
@@ -507,23 +507,23 @@ msgstr "Solo Memoria"
 
 msgctxt "#30135"
 msgid "Memory + CPU (Buggy)"
-msgstr "Memoria + CPU (Buggy)"
+msgstr "Memoria + CPU (con bug)"
 
 msgctxt "#30136"
 msgid "Hide more glaring errors in PGXP operations: the value specifies the tolerance in which PGXP values will be kept in case of geometries without proper depth information."
-msgstr "Ocultar errores más evidentes en las operaciones de PGXP: el valor especifica la tolerancia en la que se mantendrán los valores de PGXP en caso de geometrías sin la información de profundidad adecuada"
+msgstr "Nasconde gli errori più evidenti nelle operazioni PGXP: il valore specifica la tolleranza entro cui i valori PGXP vengono mantenuti nel caso di geometrie prive di informazioni di profondità corrette."
 
 msgctxt "#30137"
 msgid "Use PGXP's NCLIP implementation. Improves appearance by reducing holes in geometries with PGXP coordinates. Known to cause some games to lock up in various circumstances."
-msgstr "Utilice la implementación NCLIP de PGXP. Mejora la apariencia al reducir los agujeros en las geometrías con coordenadas PGXP. Se sabe que hace que algunos juegos se bloqueen en diversas circunstancias."
+msgstr "Usa l'implementazione NCLIP di PGXP. Migliora l'aspetto riducendo i buchi nelle geometrie con coordinate PGXP. È noto che in alcune circostanze causa il blocco di alcuni giochi."
 
 msgctxt "#30138"
 msgid "Replace native PSX affine texture mapping with perspective correct texture mapping. Eliminates position-dependent distortion and warping of textures, resulting in properly aligned textures. This option is applied only when PGXP Operation Mode is enabled. Supported by the hardware renderers and the software renderer."
-msgstr ""
+msgstr "Sostituisce il texture mapping affine nativo della PSX con un texture mapping corretto in prospettiva. Elimina la distorsione e la deformazione delle texture dipendenti dalla posizione, ottenendo texture correttamente allineate. Questa opzione si applica solo quando la modalità operativa PGXP è abilitata. Supportata dai renderer hardware e dal renderer software."
 
 msgctxt "#30139"
 msgid "On-Screen Display"
-msgstr "Mostra sullo schermo"
+msgstr "Visualizzazione su schermo"
 
 msgctxt "#30140"
 msgid "Change notifications being shown on-screen."
@@ -531,11 +531,11 @@ msgstr "Cambia le notifiche visualizzate sullo schermo."
 
 msgctxt "#30141"
 msgid "Display the internal frame rate at which the emulated PlayStation system is rendering content. Note: Requires onscreen notifications to be enabled in the libretro frontend."
-msgstr "Visualizza il contatore del frame rate interno a cui viene renderizzato il contenuto del sistema PlayStation emulato. Nota: Richiede di essere abilitato l'opzione delle notifiche su schermo in libretro."
+msgstr "Mostra il frame rate interno a cui il sistema PlayStation emulato renderizza il contenuto. Nota: richiede che le notifiche su schermo siano abilitate nel frontend libretro."
 
 msgctxt "#30142"
 msgid "Display OSD messages generated by the core."
-msgstr "Visualizza i messaggi OSD generati dal nucleo."
+msgstr "Visualizza i messaggi OSD generati dal core."
 
 msgctxt "#30143"
 msgid "Input"
@@ -547,7 +547,7 @@ msgstr "Cambia le impostazioni della pistola ottica, del mouse e del neGcon."
 
 msgctxt "#30145"
 msgid "Enable dynamic calibration of analog inputs when the device is set to DualShock, Analog Controller, Analog Joystick, or neGcon. Maximum registered input values are monitored in real time and used to scale analog coordinates passed to the emulator. This should be used for games such as Mega Man Legends 2 that expect larger values than what modern controllers provide. For best results, analog sticks should be rotated at full extent to tune the calibration algorithm each time content is loaded."
-msgstr ""
+msgstr "Abilita la calibrazione dinamica degli input analogici quando il dispositivo è impostato su DualShock, controller analogico, joylevetta analogica o neGcon. I valori massimi di input registrati vengono monitorati in tempo reale e usati per scalare le coordinate analogiche passate all'emulatore. Va usata per giochi come Mega Man Legends 2, che si aspettano valori più grandi di quelli forniti dai controller moderni. Per risultati ottimali, gli stick analogici vanno ruotati fino al massimo della corsa per regolare l'algoritmo di calibrazione ogni volta che si carica un contenuto."
 
 msgctxt "#30146"
 msgid "When the input device type is DualShock, this option allows the emulated DualShock to be toggled between DIGITAL and ANALOG mode like original hardware. Mode can also be toggled by using the selected button combination."
@@ -555,55 +555,55 @@ msgstr "Quando il tipo di dispositivo di ingresso è DualShock, questa opzione c
 
 msgctxt "#30147"
 msgid "Default-Analog"
-msgstr "Analogico di default"
+msgstr "Analogico predefinito"
 
 msgctxt "#30148"
 msgid "The button combination that will be used to toggle between DIGITAL and ANALOG mode for the emulated DualShock."
-msgstr ""
+msgstr "Combinazione di pulsanti usata per passare dalla modalità DIGITAL ad ANALOG e viceversa per il DualShock emulato."
 
 msgctxt "#30149"
 msgid "L1 + L2 + R1 + R2 + Start + Select"
-msgstr ""
+msgstr "L1 + L2 + R1 + R2 + Start + Select"
 
 msgctxt "#30150"
 msgid "L1 + R1 + Select"
-msgstr ""
+msgstr "L1 + R1 + Select"
 
 msgctxt "#30151"
 msgid "L1 + R1 + Start"
-msgstr ""
+msgstr "L1 + R1 + Start"
 
 msgctxt "#30152"
 msgid "L1 + R1 + L3"
-msgstr ""
+msgstr "L1 + R1 + L3"
 
 msgctxt "#30153"
 msgid "L1 + R1 + R3"
-msgstr ""
+msgstr "L1 + R1 + R3"
 
 msgctxt "#30154"
 msgid "L2 + R2 + Select"
-msgstr ""
+msgstr "L2 + R2 + Select"
 
 msgctxt "#30155"
 msgid "L2 + R2 + Start"
-msgstr ""
+msgstr "L2 + R2 + Start"
 
 msgctxt "#30156"
 msgid "L2 + R2 + L3"
-msgstr ""
+msgstr "L2 + R2 + L3"
 
 msgctxt "#30157"
 msgid "L2 + R2 + R3"
-msgstr ""
+msgstr "L2 + R2 + R3"
 
 msgctxt "#30158"
 msgid "L3 + R3"
-msgstr ""
+msgstr "L3 + R3"
 
 msgctxt "#30159"
 msgid "Hold time for the analog mode combo buttons."
-msgstr ""
+msgstr "Tempo di pressione per i pulsanti della combinazione della modalità analogica."
 
 msgctxt "#30160"
 msgid "0 Second Delay"
@@ -639,23 +639,23 @@ msgstr "Abilita la funzionalità multitap sulla porta 2."
 
 msgctxt "#30168"
 msgid "Use mouse-controlled 'Light Gun' or 'Touchscreen' input when device type is set to 'Guncon/G-Con 45' or 'Justifier'."
-msgstr ""
+msgstr "Usa l'input 'Pistola ottica' o 'Touchscreen' controllato dal mouse quando il tipo di dispositivo è impostato su 'Guncon/G-con 45' o 'Justifier'."
 
 msgctxt "#30169"
 msgid "Light Gun"
-msgstr "Pistola Ottica"
+msgstr "Pistola ottica"
 
 msgctxt "#30170"
 msgid "Touchscreen"
-msgstr "Schermo tattile"
+msgstr "Touchscreen"
 
 msgctxt "#30171"
 msgid "Draw a cursor on screen while using the 'Guncon/G-Con 45' and 'Justifier' input device types."
-msgstr ""
+msgstr "Disegna un cursore sullo schermo quando si usano i tipi di dispositivo di input 'Guncon/G-con 45' e 'Justifier'."
 
 msgctxt "#30172"
 msgid "disabled"
-msgstr ""
+msgstr "disabilitato"
 
 msgctxt "#30173"
 msgid "Cross"
@@ -667,7 +667,7 @@ msgstr "Puntino"
 
 msgctxt "#30175"
 msgid "Light gun crosshair color for port 1."
-msgstr ""
+msgstr "Colore del mirino della pistola ottica per la porta 1."
 
 msgctxt "#30176"
 msgid "Red"
@@ -711,15 +711,15 @@ msgstr "Bianco"
 
 msgctxt "#30186"
 msgid "Light gun crosshair color for port 2."
-msgstr ""
+msgstr "Colore del mirino della pistola ottica per la porta 2."
 
 msgctxt "#30187"
 msgid "Responsiveness of the 'Mouse' input device type."
-msgstr ""
+msgstr "Reattività del tipo di dispositivo di input 'Mouse'."
 
 msgctxt "#30188"
 msgid "Left analog stick response type when simulating the 'twist' action of emulated 'neGcon' input devices. Analog stick displacement may be mapped to neGcon rotation angle either linearly, quadratically or cubically. 'Quadratic' allows for greater precision than 'Linear' when making small movements. 'Cubic' further increases small movement precision, but 'exaggerates' larger movements. Note: 'Linear' is only recommended when using racing wheel peripherals. Conventional controllers implement analog input in a manner fundamentally different from the neGcon 'twist' mechanism, such that linear mapping over-amplifies small movements, impairing fine control. In most cases, 'Quadratic' provides the closest approximation of real hardware."
-msgstr ""
+msgstr "Tipo di risposta dello levetta analogica sinistro quando si simula l'azione di 'torsione' dei dispositivi di input 'neGcon' emulati. Lo spostamento dello levetta analogica può essere mappato sull'angolo di rotazione del neGcon in modo lineare, quadratico o cubico. 'Quadratico' permette una precisione maggiore di 'Lineare' nei piccoli movimenti. 'Cubico' aumenta ulteriormente la precisione dei piccoli movimenti, ma 'esagera' i movimenti più ampi. Nota: 'Lineare' è consigliata solo con le periferiche a volante da corsa. I controller convenzionali implementano l'input analogico in modo fondamentalmente diverso dal meccanismo di 'torsione' del neGcon, per cui la mappatura lineare amplifica troppo i piccoli movimenti, compromettendo il controllo fine. Nella maggior parte dei casi 'Quadratico' offre l'approssimazione più vicina all'hardware reale."
 
 msgctxt "#30189"
 msgid "Linear"
@@ -735,27 +735,27 @@ msgstr "Cubico"
 
 msgctxt "#30192"
 msgid "Left analog stick deadzone when simulating the 'twist' action of emulated 'neGcon' input devices. Used to eliminate controller drift. Note: Most neGcon-compatible titles provide in-game options for setting a 'twist' deadzone value. To avoid loss of precision, the in-game deadzone should *always* be set to zero. Any required adjustments should *only* be applied via this core option. This is particularly important when 'neGcon Twist Response' is set to 'Quadratic' or 'Cubic'."
-msgstr ""
+msgstr "Zona morta dello levetta analogica sinistro quando si simula l'azione di 'torsione' dei dispositivi di input 'neGcon' emulati. Serve a eliminare la deriva del controller. Nota: la maggior parte dei titoli compatibili con neGcon offre nel gioco opzioni per impostare un valore di zona morta della 'torsione'. Per evitare perdite di precisione, la zona morta nel gioco va impostata *sempre* a zero. Le regolazioni necessarie vanno applicate *solo* tramite questa opzione del core. Questo è particolarmente importante quando la 'Risposta della torsione neGcon' è impostata su 'Quadratico' o 'Cubico'."
 
 msgctxt "#30193"
 msgid "Memory Card"
-msgstr "Scheda Di Memoria"
+msgstr "Memory card"
 
 msgctxt "#30194"
 msgid "Change virtual memory card related settings."
-msgstr "Cambia le impostazioni relative alla scheda di memoria virtuale."
+msgstr "Cambia le impostazioni relative alle memory card virtuali."
 
 msgctxt "#30195"
 msgid "Save data format used for the left memory card slot. 'Mednafen' may be used for compatibility with the stand-alone version of Mednafen. When used with Beetle PSX, Libretro (.srm) and Mednafen (.mcr) saves have internally identical formats and can be converted between one another via renaming. Restart required."
-msgstr ""
+msgstr "Formato dei dati di salvataggio usato per lo slot sinistro della memory card. 'Mednafen' può essere usato per la compatibilità con la versione standalone di Mednafen. Con Beetle PSX, i salvataggi libretro (.srm) e Mednafen (.mcr) hanno formati internamente identici e possono essere convertiti l'uno nell'altro rinominandoli. Richiede il riavvio."
 
 msgctxt "#30196"
 msgid "Libretro"
-msgstr ""
+msgstr "Libretro"
 
 msgctxt "#30197"
 msgid "Mednafen"
-msgstr ""
+msgstr "Mednafen"
 
 msgctxt "#30198"
 msgid "Emulate a second memory card in the right memory card slot. Note: Some games require this option to be disabled for correct operation (e.g. Codename Tenka). Note: Memory Card Slot 2 uses the Mednafen (.mcr) save format. Restart required."
@@ -767,19 +767,19 @@ msgstr "Usa un'unica memory card invece di memory card separate per ogni contenu
 
 msgctxt "#30200"
 msgid "Memory card currently loaded in the left slot. This option will only work if Memory Card Method is set to Mednafen."
-msgstr ""
+msgstr "Memory card attualmente caricata nello slot sinistro. Questa opzione funziona solo se il metodo della memory card è impostato su Mednafen."
 
 msgctxt "#30201"
 msgid "Memory card currently loaded in the right slot. This option will only work if Memory Card Slot 2 is enabled."
-msgstr ""
+msgstr "Memory card attualmente caricata nello slot destro. Questa opzione funziona solo se lo slot 2 della memory card è abilitato."
 
 msgctxt "#30202"
 msgid "1 (Default)"
-msgstr ""
+msgstr "1 (predefinito)"
 
 msgctxt "#30203"
 msgid "Emulation Hacks"
-msgstr "Hack di Emulazione"
+msgstr "Hack di emulazione"
 
 msgctxt "#30204"
 msgid "Change emulation accuracy settings affecting low-level performance and compatibility."
@@ -787,7 +787,7 @@ msgstr "Cambia le impostazioni di precisione di emulazione che influenzano prest
 
 msgctxt "#30205"
 msgid "Some games (e.g. Doom, Hexen, Soul Blade, etc.) draw horizontal lines by stretching single-pixel-high triangles across the screen, which are rasterized as a row of pixels on original hardware. This hack detects these small triangles and converts them to quads as required, allowing them to be displayed properly on the hardware renderers and at upscaled internal resolutions. 'Aggressive' is required for some titles (e.g. Dark Forces, Duke Nukem) but may otherwise introduce graphical glitches. Leave at 'Default' if unsure."
-msgstr ""
+msgstr "Alcuni giochi (ad es. Doom, Hexen, Soul Blade, ecc.) disegnano linee orizzontali allungando sullo schermo triangoli alti un solo pixel, che sull'hardware originale vengono rasterizzati come una riga di pixel. Questo hack rileva questi piccoli triangoli e li converte in quadrilateri quando necessario, permettendo di mostrarli correttamente sui renderer hardware e alle risoluzioni interne ingrandite. 'Aggressivo' è richiesto per alcuni titoli (ad es. Dark Forces, Duke Nukem) ma può altrimenti introdurre glitch grafici. Lascia 'Predefinito' se non sei sicuro."
 
 msgctxt "#30206"
 msgid "Default"
@@ -803,11 +803,11 @@ msgstr "Render il contenuto 3D anamorficamente ed emette il framebuffer emulato 
 
 msgctxt "#30209"
 msgid "Aspect ratio to be used by the Widescreen Mode Hack."
-msgstr ""
+msgstr "Proporzioni usate dall'Hack modalità widescreen."
 
 msgctxt "#30210"
 msgid "Skip the per-sample processing of voices whose envelope has fully released. Audio output is identical; the optimization automatically disables itself while the SPU IRQ is in use. Saves roughly 5-10% of frame time. Disable for fully accurate SPU register state."
-msgstr ""
+msgstr "Salta l'elaborazione per campione delle voci il cui inviluppo si è completamente esaurito. L'uscita audio è identica; l'ottimizzazione si disattiva automaticamente mentre l'IRQ della SPU è in uso. Fa risparmiare circa il 5-10% del tempo di fotogramma. Disabilitala per uno stato dei registri della SPU del tutto accurato."
 
 msgctxt "#30211"
 msgid "Dynamically recompile CPU instructions to native instructions. Much faster than interpreter, but CPU timing is less accurate, and may have bugs."
@@ -819,7 +819,7 @@ msgstr "Disabilitato (Beetle Interpreter)"
 
 msgctxt "#30213"
 msgid "Max Performance"
-msgstr "Performance Massima"
+msgstr "Prestazioni massime"
 
 msgctxt "#30214"
 msgid "Lightrec Interpreter"
@@ -827,11 +827,11 @@ msgstr "Interprete Lightrec"
 
 msgctxt "#30215"
 msgid "Some games require 'Full' invalidation, some require 'DMA Only'."
-msgstr "Alcuni giochi richiedono 'Full' invalidazione, alcuni richiedono 'DMA soltanto'."
+msgstr "Alcuni giochi richiedono l'invalidazione 'Completo', altri 'Solo DMA'."
 
 msgctxt "#30216"
 msgid "Full"
-msgstr "Pieno"
+msgstr "Completo"
 
 msgctxt "#30217"
 msgid "DMA Only (Slightly Faster)"
@@ -839,19 +839,19 @@ msgstr "Solo DMA (Leggermente più Veloce)"
 
 msgctxt "#30218"
 msgid "Cycles the dynarec charges per CPU instruction. '2' is faster, but the emulated CPU appears half-speed to games that pace themselves against it - set '1' for games whose CD streaming stalls or hangs under the dynarec (e.g. Parasite Eve 2). The '1' setting charges memory accesses two cycles and everything else one, close to the real CPU."
-msgstr ""
+msgstr "Cicli che il dynarec addebita per ogni istruzione della CPU. '2' è più veloce, ma la CPU emulata appare a metà velocità ai giochi che regolano il proprio ritmo su di essa: imposta '1' per i giochi il cui streaming da CD si blocca o si interrompe con il dynarec (ad es. Parasite Eve 2). L'impostazione '1' addebita due cicli per gli accessi alla memoria e uno per tutto il resto, in modo simile alla CPU reale."
 
 msgctxt "#30219"
 msgid "2 (Default)"
-msgstr ""
+msgstr "2 (predefinito)"
 
 msgctxt "#30220"
 msgid "1 (Accurate, Fixes Parasite Eve 2 etc.)"
-msgstr ""
+msgstr "1 (accurato, corregge Parasite Eve 2 ecc.)"
 
 msgctxt "#30221"
 msgid "Max cycles run by CPU before a GPU/DMA/MDEC/Timer Update is checked, higher number will be faster, has much less impact on beetle interpreter than dynarec."
-msgstr "Max cicli eseguiti dalla CPU prima che un GPU/DMA/MDEC/Timer Update è controllato, numero più alto sarà più veloce, ha molto meno impatto sull'interprete coleottero di dynarec."
+msgstr "Numero massimo di cicli eseguiti dalla CPU prima che venga controllato un aggiornamento di GPU/DMA/MDEC/Timer: un numero più alto sarà più veloce, ma ha un impatto molto minore sull'interprete Beetle rispetto al dynarec."
 
 msgctxt "#30222"
 msgid "128 (Default)"
@@ -859,1139 +859,1139 @@ msgstr "128 (Predefinito)"
 
 msgctxt "#30223"
 msgid "Max SPU samples to run before a SPU Update is checked, higher number will be faster, but will cause sound glitches in some games with anything other than 1."
-msgstr "Max campioni SPU da eseguire prima che venga controllato un aggiornamento SPU, il numero più alto sarà più veloce, ma causerà problemi sonori in alcuni giochi con qualcosa di diverso da 1."
+msgstr "Numero massimo di campioni SPU da eseguire prima che venga controllato un aggiornamento della SPU: un numero più alto sarà più veloce, ma causerà problemi audio in alcuni giochi con valori diversi da 1."
 
 msgctxt "#30224"
 msgid "Enabled will generate faster code, but potentially crash, by assuming sp and gp registers always point to ram, disabled is more widely compatible"
-msgstr ""
+msgstr "Se abilitata, genera codice più veloce ma con possibili crash, presumendo che i registri sp e gp puntino sempre alla RAM; se disabilitata, la compatibilità è più ampia"
 
 msgctxt "#30225"
 msgid "50%"
-msgstr ""
+msgstr "50%"
 
 msgctxt "#30226"
 msgid "60%"
-msgstr ""
+msgstr "60%"
 
 msgctxt "#30227"
 msgid "70%"
-msgstr ""
+msgstr "70%"
 
 msgctxt "#30228"
 msgid "80%"
-msgstr ""
+msgstr "80%"
 
 msgctxt "#30229"
 msgid "90%"
-msgstr ""
+msgstr "90%"
 
 msgctxt "#30230"
 msgid "110%"
-msgstr ""
+msgstr "110%"
 
 msgctxt "#30231"
 msgid "120%"
-msgstr ""
+msgstr "120%"
 
 msgctxt "#30232"
 msgid "130%"
-msgstr ""
+msgstr "130%"
 
 msgctxt "#30233"
 msgid "140%"
-msgstr ""
+msgstr "140%"
 
 msgctxt "#30234"
 msgid "150%"
-msgstr ""
+msgstr "150%"
 
 msgctxt "#30235"
 msgid "160%"
-msgstr ""
+msgstr "160%"
 
 msgctxt "#30236"
 msgid "170%"
-msgstr ""
+msgstr "170%"
 
 msgctxt "#30237"
 msgid "180%"
-msgstr ""
+msgstr "180%"
 
 msgctxt "#30238"
 msgid "190%"
-msgstr ""
+msgstr "190%"
 
 msgctxt "#30239"
 msgid "200%"
-msgstr ""
+msgstr "200%"
 
 msgctxt "#30240"
 msgid "210%"
-msgstr ""
+msgstr "210%"
 
 msgctxt "#30241"
 msgid "220%"
-msgstr ""
+msgstr "220%"
 
 msgctxt "#30242"
 msgid "230%"
-msgstr ""
+msgstr "230%"
 
 msgctxt "#30243"
 msgid "240%"
-msgstr ""
+msgstr "240%"
 
 msgctxt "#30244"
 msgid "250%"
-msgstr ""
+msgstr "250%"
 
 msgctxt "#30245"
 msgid "260%"
-msgstr ""
+msgstr "260%"
 
 msgctxt "#30246"
 msgid "270%"
-msgstr ""
+msgstr "270%"
 
 msgctxt "#30247"
 msgid "280%"
-msgstr ""
+msgstr "280%"
 
 msgctxt "#30248"
 msgid "290%"
-msgstr ""
+msgstr "290%"
 
 msgctxt "#30249"
 msgid "300%"
-msgstr ""
+msgstr "300%"
 
 msgctxt "#30250"
 msgid "310%"
-msgstr ""
+msgstr "310%"
 
 msgctxt "#30251"
 msgid "320%"
-msgstr ""
+msgstr "320%"
 
 msgctxt "#30252"
 msgid "330%"
-msgstr ""
+msgstr "330%"
 
 msgctxt "#30253"
 msgid "340%"
-msgstr ""
+msgstr "340%"
 
 msgctxt "#30254"
 msgid "350%"
-msgstr ""
+msgstr "350%"
 
 msgctxt "#30255"
 msgid "360%"
-msgstr ""
+msgstr "360%"
 
 msgctxt "#30256"
 msgid "370%"
-msgstr ""
+msgstr "370%"
 
 msgctxt "#30257"
 msgid "380%"
-msgstr ""
+msgstr "380%"
 
 msgctxt "#30258"
 msgid "390%"
-msgstr ""
+msgstr "390%"
 
 msgctxt "#30259"
 msgid "400%"
-msgstr ""
+msgstr "400%"
 
 msgctxt "#30260"
 msgid "410%"
-msgstr ""
+msgstr "410%"
 
 msgctxt "#30261"
 msgid "420%"
-msgstr ""
+msgstr "420%"
 
 msgctxt "#30262"
 msgid "430%"
-msgstr ""
+msgstr "430%"
 
 msgctxt "#30263"
 msgid "440%"
-msgstr ""
+msgstr "440%"
 
 msgctxt "#30264"
 msgid "450%"
-msgstr ""
+msgstr "450%"
 
 msgctxt "#30265"
 msgid "460%"
-msgstr ""
+msgstr "460%"
 
 msgctxt "#30266"
 msgid "470%"
-msgstr ""
+msgstr "470%"
 
 msgctxt "#30267"
 msgid "480%"
-msgstr ""
+msgstr "480%"
 
 msgctxt "#30268"
 msgid "490%"
-msgstr ""
+msgstr "490%"
 
 msgctxt "#30269"
 msgid "500%"
-msgstr ""
+msgstr "500%"
 
 msgctxt "#30270"
 msgid "510%"
-msgstr ""
+msgstr "510%"
 
 msgctxt "#30271"
 msgid "520%"
-msgstr ""
+msgstr "520%"
 
 msgctxt "#30272"
 msgid "530%"
-msgstr ""
+msgstr "530%"
 
 msgctxt "#30273"
 msgid "540%"
-msgstr ""
+msgstr "540%"
 
 msgctxt "#30274"
 msgid "550%"
-msgstr ""
+msgstr "550%"
 
 msgctxt "#30275"
 msgid "560%"
-msgstr ""
+msgstr "560%"
 
 msgctxt "#30276"
 msgid "570%"
-msgstr ""
+msgstr "570%"
 
 msgctxt "#30277"
 msgid "580%"
-msgstr ""
+msgstr "580%"
 
 msgctxt "#30278"
 msgid "590%"
-msgstr ""
+msgstr "590%"
 
 msgctxt "#30279"
 msgid "600%"
-msgstr ""
+msgstr "600%"
 
 msgctxt "#30280"
 msgid "610%"
-msgstr ""
+msgstr "610%"
 
 msgctxt "#30281"
 msgid "620%"
-msgstr ""
+msgstr "620%"
 
 msgctxt "#30282"
 msgid "630%"
-msgstr ""
+msgstr "630%"
 
 msgctxt "#30283"
 msgid "640%"
-msgstr ""
+msgstr "640%"
 
 msgctxt "#30284"
 msgid "650%"
-msgstr ""
+msgstr "650%"
 
 msgctxt "#30285"
 msgid "660%"
-msgstr ""
+msgstr "660%"
 
 msgctxt "#30286"
 msgid "670%"
-msgstr ""
+msgstr "670%"
 
 msgctxt "#30287"
 msgid "680%"
-msgstr ""
+msgstr "680%"
 
 msgctxt "#30288"
 msgid "690%"
-msgstr ""
+msgstr "690%"
 
 msgctxt "#30289"
 msgid "700%"
-msgstr ""
+msgstr "700%"
 
 msgctxt "#30290"
 msgid "710%"
-msgstr ""
+msgstr "710%"
 
 msgctxt "#30291"
 msgid "720%"
-msgstr ""
+msgstr "720%"
 
 msgctxt "#30292"
 msgid "730%"
-msgstr ""
+msgstr "730%"
 
 msgctxt "#30293"
 msgid "740%"
-msgstr ""
+msgstr "740%"
 
 msgctxt "#30294"
 msgid "750%"
-msgstr ""
+msgstr "750%"
 
 msgctxt "#30295"
 msgid "2x"
-msgstr ""
+msgstr "2x"
 
 msgctxt "#30296"
 msgid "4x"
-msgstr ""
+msgstr "4x"
 
 msgctxt "#30297"
 msgid "8x"
-msgstr ""
+msgstr "8x"
 
 msgctxt "#30298"
 msgid "16x"
-msgstr ""
+msgstr "16x"
 
 msgctxt "#30299"
 msgid "32x"
-msgstr ""
+msgstr "32x"
 
 msgctxt "#30300"
 msgid "6x"
-msgstr ""
+msgstr "6x"
 
 msgctxt "#30301"
 msgid "10x"
-msgstr ""
+msgstr "10x"
 
 msgctxt "#30302"
 msgid "12x"
-msgstr ""
+msgstr "12x"
 
 msgctxt "#30303"
 msgid "14x"
-msgstr ""
+msgstr "14x"
 
 msgctxt "#30304"
 msgid "1px"
-msgstr ""
+msgstr "1px"
 
 msgctxt "#30305"
 msgid "2px"
-msgstr ""
+msgstr "2px"
 
 msgctxt "#30306"
 msgid "3px"
-msgstr ""
+msgstr "3px"
 
 msgctxt "#30307"
 msgid "4px"
-msgstr ""
+msgstr "4px"
 
 msgctxt "#30308"
 msgid "5px"
-msgstr ""
+msgstr "5px"
 
 msgctxt "#30309"
 msgid "6px"
-msgstr ""
+msgstr "6px"
 
 msgctxt "#30310"
 msgid "7px"
-msgstr ""
+msgstr "7px"
 
 msgctxt "#30311"
 msgid "8px"
-msgstr ""
+msgstr "8px"
 
 msgctxt "#30312"
 msgid "9px"
-msgstr ""
+msgstr "9px"
 
 msgctxt "#30313"
 msgid "10px"
-msgstr ""
+msgstr "10px"
 
 msgctxt "#30314"
 msgid "11px"
-msgstr ""
+msgstr "11px"
 
 msgctxt "#30315"
 msgid "12px"
-msgstr ""
+msgstr "12px"
 
 msgctxt "#30316"
 msgid "13px"
-msgstr ""
+msgstr "13px"
 
 msgctxt "#30317"
 msgid "14px"
-msgstr ""
+msgstr "14px"
 
 msgctxt "#30318"
 msgid "15px"
-msgstr ""
+msgstr "15px"
 
 msgctxt "#30319"
 msgid "16px"
-msgstr ""
+msgstr "16px"
 
 msgctxt "#30320"
 msgid "17px"
-msgstr ""
+msgstr "17px"
 
 msgctxt "#30321"
 msgid "18px"
-msgstr ""
+msgstr "18px"
 
 msgctxt "#30322"
 msgid "19px"
-msgstr ""
+msgstr "19px"
 
 msgctxt "#30323"
 msgid "20px"
-msgstr ""
+msgstr "20px"
 
 msgctxt "#30324"
 msgid "-12px"
-msgstr ""
+msgstr "-12px"
 
 msgctxt "#30325"
 msgid "-11px"
-msgstr ""
+msgstr "-11px"
 
 msgctxt "#30326"
 msgid "-10px"
-msgstr ""
+msgstr "-10px"
 
 msgctxt "#30327"
 msgid "-9px"
-msgstr ""
+msgstr "-9px"
 
 msgctxt "#30328"
 msgid "-8px"
-msgstr ""
+msgstr "-8px"
 
 msgctxt "#30329"
 msgid "-7px"
-msgstr ""
+msgstr "-7px"
 
 msgctxt "#30330"
 msgid "-6px"
-msgstr ""
+msgstr "-6px"
 
 msgctxt "#30331"
 msgid "-5px"
-msgstr ""
+msgstr "-5px"
 
 msgctxt "#30332"
 msgid "-4px"
-msgstr ""
+msgstr "-4px"
 
 msgctxt "#30333"
 msgid "-3px"
-msgstr ""
+msgstr "-3px"
 
 msgctxt "#30334"
 msgid "-2px"
-msgstr ""
+msgstr "-2px"
 
 msgctxt "#30335"
 msgid "-1px"
-msgstr ""
+msgstr "-1px"
 
 msgctxt "#30336"
 msgid "+1px"
-msgstr ""
+msgstr "+1px"
 
 msgctxt "#30337"
 msgid "+2px"
-msgstr ""
+msgstr "+2px"
 
 msgctxt "#30338"
 msgid "+3px"
-msgstr ""
+msgstr "+3px"
 
 msgctxt "#30339"
 msgid "+4px"
-msgstr ""
+msgstr "+4px"
 
 msgctxt "#30340"
 msgid "+5px"
-msgstr ""
+msgstr "+5px"
 
 msgctxt "#30341"
 msgid "+6px"
-msgstr ""
+msgstr "+6px"
 
 msgctxt "#30342"
 msgid "+7px"
-msgstr ""
+msgstr "+7px"
 
 msgctxt "#30343"
 msgid "+8px"
-msgstr ""
+msgstr "+8px"
 
 msgctxt "#30344"
 msgid "+9px"
-msgstr ""
+msgstr "+9px"
 
 msgctxt "#30345"
 msgid "+10px"
-msgstr ""
+msgstr "+10px"
 
 msgctxt "#30346"
 msgid "+11px"
-msgstr ""
+msgstr "+11px"
 
 msgctxt "#30347"
 msgid "+12px"
-msgstr ""
+msgstr "+12px"
 
 msgctxt "#30348"
 msgid "1"
-msgstr ""
+msgstr "1"
 
 msgctxt "#30349"
 msgid "2"
-msgstr ""
+msgstr "2"
 
 msgctxt "#30350"
 msgid "3"
-msgstr ""
+msgstr "3"
 
 msgctxt "#30351"
 msgid "4"
-msgstr ""
+msgstr "4"
 
 msgctxt "#30352"
 msgid "5"
-msgstr ""
+msgstr "5"
 
 msgctxt "#30353"
 msgid "6"
-msgstr ""
+msgstr "6"
 
 msgctxt "#30354"
 msgid "7"
-msgstr ""
+msgstr "7"
 
 msgctxt "#30355"
 msgid "8"
-msgstr ""
+msgstr "8"
 
 msgctxt "#30356"
 msgid "9"
-msgstr ""
+msgstr "9"
 
 msgctxt "#30357"
 msgid "10"
-msgstr ""
+msgstr "10"
 
 msgctxt "#30358"
 msgid "11"
-msgstr ""
+msgstr "11"
 
 msgctxt "#30359"
 msgid "12"
-msgstr ""
+msgstr "12"
 
 msgctxt "#30360"
 msgid "13"
-msgstr ""
+msgstr "13"
 
 msgctxt "#30361"
 msgid "14"
-msgstr ""
+msgstr "14"
 
 msgctxt "#30362"
 msgid "15"
-msgstr ""
+msgstr "15"
 
 msgctxt "#30363"
 msgid "16"
-msgstr ""
+msgstr "16"
 
 msgctxt "#30364"
 msgid "17"
-msgstr ""
+msgstr "17"
 
 msgctxt "#30365"
 msgid "18"
-msgstr ""
+msgstr "18"
 
 msgctxt "#30366"
 msgid "19"
-msgstr ""
+msgstr "19"
 
 msgctxt "#30367"
 msgid "20"
-msgstr ""
+msgstr "20"
 
 msgctxt "#30368"
 msgid "21"
-msgstr ""
+msgstr "21"
 
 msgctxt "#30369"
 msgid "22"
-msgstr ""
+msgstr "22"
 
 msgctxt "#30370"
 msgid "23"
-msgstr ""
+msgstr "23"
 
 msgctxt "#30371"
 msgid "24"
-msgstr ""
+msgstr "24"
 
 msgctxt "#30372"
 msgid "25"
-msgstr ""
+msgstr "25"
 
 msgctxt "#30373"
 msgid "26"
-msgstr ""
+msgstr "26"
 
 msgctxt "#30374"
 msgid "27"
-msgstr ""
+msgstr "27"
 
 msgctxt "#30375"
 msgid "28"
-msgstr ""
+msgstr "28"
 
 msgctxt "#30376"
 msgid "29"
-msgstr ""
+msgstr "29"
 
 msgctxt "#30377"
 msgid "30"
-msgstr ""
+msgstr "30"
 
 msgctxt "#30378"
 msgid "31"
-msgstr ""
+msgstr "31"
 
 msgctxt "#30379"
 msgid "32"
-msgstr ""
+msgstr "32"
 
 msgctxt "#30380"
 msgid "33"
-msgstr ""
+msgstr "33"
 
 msgctxt "#30381"
 msgid "34"
-msgstr ""
+msgstr "34"
 
 msgctxt "#30382"
 msgid "35"
-msgstr ""
+msgstr "35"
 
 msgctxt "#30383"
 msgid "36"
-msgstr ""
+msgstr "36"
 
 msgctxt "#30384"
 msgid "37"
-msgstr ""
+msgstr "37"
 
 msgctxt "#30385"
 msgid "38"
-msgstr ""
+msgstr "38"
 
 msgctxt "#30386"
 msgid "39"
-msgstr ""
+msgstr "39"
 
 msgctxt "#30387"
 msgid "40"
-msgstr ""
+msgstr "40"
 
 msgctxt "#30388"
 msgid "210"
-msgstr ""
+msgstr "210"
 
 msgctxt "#30389"
 msgid "211"
-msgstr ""
+msgstr "211"
 
 msgctxt "#30390"
 msgid "212"
-msgstr ""
+msgstr "212"
 
 msgctxt "#30391"
 msgid "213"
-msgstr ""
+msgstr "213"
 
 msgctxt "#30392"
 msgid "214"
-msgstr ""
+msgstr "214"
 
 msgctxt "#30393"
 msgid "215"
-msgstr ""
+msgstr "215"
 
 msgctxt "#30394"
 msgid "216"
-msgstr ""
+msgstr "216"
 
 msgctxt "#30395"
 msgid "217"
-msgstr ""
+msgstr "217"
 
 msgctxt "#30396"
 msgid "218"
-msgstr ""
+msgstr "218"
 
 msgctxt "#30397"
 msgid "219"
-msgstr ""
+msgstr "219"
 
 msgctxt "#30398"
 msgid "220"
-msgstr ""
+msgstr "220"
 
 msgctxt "#30399"
 msgid "221"
-msgstr ""
+msgstr "221"
 
 msgctxt "#30400"
 msgid "222"
-msgstr ""
+msgstr "222"
 
 msgctxt "#30401"
 msgid "223"
-msgstr ""
+msgstr "223"
 
 msgctxt "#30402"
 msgid "224"
-msgstr ""
+msgstr "224"
 
 msgctxt "#30403"
 msgid "225"
-msgstr ""
+msgstr "225"
 
 msgctxt "#30404"
 msgid "226"
-msgstr ""
+msgstr "226"
 
 msgctxt "#30405"
 msgid "227"
-msgstr ""
+msgstr "227"
 
 msgctxt "#30406"
 msgid "228"
-msgstr ""
+msgstr "228"
 
 msgctxt "#30407"
 msgid "229"
-msgstr ""
+msgstr "229"
 
 msgctxt "#30408"
 msgid "230"
-msgstr ""
+msgstr "230"
 
 msgctxt "#30409"
 msgid "231"
-msgstr ""
+msgstr "231"
 
 msgctxt "#30410"
 msgid "232"
-msgstr ""
+msgstr "232"
 
 msgctxt "#30411"
 msgid "233"
-msgstr ""
+msgstr "233"
 
 msgctxt "#30412"
 msgid "234"
-msgstr ""
+msgstr "234"
 
 msgctxt "#30413"
 msgid "235"
-msgstr ""
+msgstr "235"
 
 msgctxt "#30414"
 msgid "236"
-msgstr ""
+msgstr "236"
 
 msgctxt "#30415"
 msgid "237"
-msgstr ""
+msgstr "237"
 
 msgctxt "#30416"
 msgid "238"
-msgstr ""
+msgstr "238"
 
 msgctxt "#30417"
 msgid "239"
-msgstr ""
+msgstr "239"
 
 msgctxt "#30418"
 msgid "240"
-msgstr ""
+msgstr "240"
 
 msgctxt "#30419"
 msgid "241"
-msgstr ""
+msgstr "241"
 
 msgctxt "#30420"
 msgid "242"
-msgstr ""
+msgstr "242"
 
 msgctxt "#30421"
 msgid "243"
-msgstr ""
+msgstr "243"
 
 msgctxt "#30422"
 msgid "244"
-msgstr ""
+msgstr "244"
 
 msgctxt "#30423"
 msgid "245"
-msgstr ""
+msgstr "245"
 
 msgctxt "#30424"
 msgid "246"
-msgstr ""
+msgstr "246"
 
 msgctxt "#30425"
 msgid "247"
-msgstr ""
+msgstr "247"
 
 msgctxt "#30426"
 msgid "248"
-msgstr ""
+msgstr "248"
 
 msgctxt "#30427"
 msgid "249"
-msgstr ""
+msgstr "249"
 
 msgctxt "#30428"
 msgid "250"
-msgstr ""
+msgstr "250"
 
 msgctxt "#30429"
 msgid "251"
-msgstr ""
+msgstr "251"
 
 msgctxt "#30430"
 msgid "252"
-msgstr ""
+msgstr "252"
 
 msgctxt "#30431"
 msgid "253"
-msgstr ""
+msgstr "253"
 
 msgctxt "#30432"
 msgid "254"
-msgstr ""
+msgstr "254"
 
 msgctxt "#30433"
 msgid "255"
-msgstr ""
+msgstr "255"
 
 msgctxt "#30434"
 msgid "256"
-msgstr ""
+msgstr "256"
 
 msgctxt "#30435"
 msgid "257"
-msgstr ""
+msgstr "257"
 
 msgctxt "#30436"
 msgid "258"
-msgstr ""
+msgstr "258"
 
 msgctxt "#30437"
 msgid "259"
-msgstr ""
+msgstr "259"
 
 msgctxt "#30438"
 msgid "260"
-msgstr ""
+msgstr "260"
 
 msgctxt "#30439"
 msgid "261"
-msgstr ""
+msgstr "261"
 
 msgctxt "#30440"
 msgid "262"
-msgstr ""
+msgstr "262"
 
 msgctxt "#30441"
 msgid "263"
-msgstr ""
+msgstr "263"
 
 msgctxt "#30442"
 msgid "264"
-msgstr ""
+msgstr "264"
 
 msgctxt "#30443"
 msgid "265"
-msgstr ""
+msgstr "265"
 
 msgctxt "#30444"
 msgid "266"
-msgstr ""
+msgstr "266"
 
 msgctxt "#30445"
 msgid "267"
-msgstr ""
+msgstr "267"
 
 msgctxt "#30446"
 msgid "268"
-msgstr ""
+msgstr "268"
 
 msgctxt "#30447"
 msgid "269"
-msgstr ""
+msgstr "269"
 
 msgctxt "#30448"
 msgid "270"
-msgstr ""
+msgstr "270"
 
 msgctxt "#30449"
 msgid "271"
-msgstr ""
+msgstr "271"
 
 msgctxt "#30450"
 msgid "272"
-msgstr ""
+msgstr "272"
 
 msgctxt "#30451"
 msgid "273"
-msgstr ""
+msgstr "273"
 
 msgctxt "#30452"
 msgid "274"
-msgstr ""
+msgstr "274"
 
 msgctxt "#30453"
 msgid "275"
-msgstr ""
+msgstr "275"
 
 msgctxt "#30454"
 msgid "276"
-msgstr ""
+msgstr "276"
 
 msgctxt "#30455"
 msgid "277"
-msgstr ""
+msgstr "277"
 
 msgctxt "#30456"
 msgid "278"
-msgstr ""
+msgstr "278"
 
 msgctxt "#30457"
 msgid "279"
-msgstr ""
+msgstr "279"
 
 msgctxt "#30458"
 msgid "280"
-msgstr ""
+msgstr "280"
 
 msgctxt "#30459"
 msgid "281"
-msgstr ""
+msgstr "281"
 
 msgctxt "#30460"
 msgid "282"
-msgstr ""
+msgstr "282"
 
 msgctxt "#30461"
 msgid "283"
-msgstr ""
+msgstr "283"
 
 msgctxt "#30462"
 msgid "284"
-msgstr ""
+msgstr "284"
 
 msgctxt "#30463"
 msgid "285"
-msgstr ""
+msgstr "285"
 
 msgctxt "#30464"
 msgid "286"
-msgstr ""
+msgstr "286"
 
 msgctxt "#30465"
 msgid "0px"
-msgstr ""
+msgstr "0px"
 
 msgctxt "#30466"
 msgid "41"
-msgstr ""
+msgstr "41"
 
 msgctxt "#30467"
 msgid "42"
-msgstr ""
+msgstr "42"
 
 msgctxt "#30468"
 msgid "43"
-msgstr ""
+msgstr "43"
 
 msgctxt "#30469"
 msgid "44"
-msgstr ""
+msgstr "44"
 
 msgctxt "#30470"
 msgid "45"
-msgstr ""
+msgstr "45"
 
 msgctxt "#30471"
 msgid "46"
-msgstr ""
+msgstr "46"
 
 msgctxt "#30472"
 msgid "47"
-msgstr ""
+msgstr "47"
 
 msgctxt "#30473"
 msgid "48"
-msgstr ""
+msgstr "48"
 
 msgctxt "#30474"
 msgid "49"
-msgstr ""
+msgstr "49"
 
 msgctxt "#30475"
 msgid "50"
-msgstr ""
+msgstr "50"
 
 msgctxt "#30476"
 msgid "51"
-msgstr ""
+msgstr "51"
 
 msgctxt "#30477"
 msgid "52"
-msgstr ""
+msgstr "52"
 
 msgctxt "#30478"
 msgid "53"
-msgstr ""
+msgstr "53"
 
 msgctxt "#30479"
 msgid "54"
-msgstr ""
+msgstr "54"
 
 msgctxt "#30480"
 msgid "55"
-msgstr ""
+msgstr "55"
 
 msgctxt "#30481"
 msgid "56"
-msgstr ""
+msgstr "56"
 
 msgctxt "#30482"
 msgid "57"
-msgstr ""
+msgstr "57"
 
 msgctxt "#30483"
 msgid "58"
-msgstr ""
+msgstr "58"
 
 msgctxt "#30484"
 msgid "59"
-msgstr ""
+msgstr "59"
 
 msgctxt "#30485"
 msgid "60"
-msgstr ""
+msgstr "60"
 
 msgctxt "#30486"
 msgid "61"
-msgstr ""
+msgstr "61"
 
 msgctxt "#30487"
 msgid "62"
-msgstr ""
+msgstr "62"
 
 msgctxt "#30488"
 msgid "63"
-msgstr ""
+msgstr "63"
 
 msgctxt "#30489"
 msgid "384"
-msgstr ""
+msgstr "384"
 
 msgctxt "#30490"
 msgid "512"
-msgstr ""
+msgstr "512"
 
 msgctxt "#30491"
 msgid "640"
-msgstr ""
+msgstr "640"
 
 msgctxt "#30492"
 msgid "768"
-msgstr ""
+msgstr "768"
 
 msgctxt "#30493"
 msgid "896"
-msgstr ""
+msgstr "896"
 
 msgctxt "#30494"
 msgid "1024"
-msgstr ""
+msgstr "1024"
 
 msgctxt "#30495"
 msgid "1152"
-msgstr ""
+msgstr "1152"
 
 msgctxt "#30496"
 msgid "1280"
-msgstr ""
+msgstr "1280"
 
 msgctxt "#30497"
 msgid "1408"
-msgstr ""
+msgstr "1408"
 
 msgctxt "#30498"
 msgid "1536"
-msgstr ""
+msgstr "1536"
 
 msgctxt "#30499"
 msgid "1664"
-msgstr ""
+msgstr "1664"
 
 msgctxt "#30500"
 msgid "1792"
-msgstr ""
+msgstr "1792"
 
 msgctxt "#30501"
 msgid "1920"
-msgstr ""
+msgstr "1920"
 
 msgctxt "#30502"
 msgid "2048"
-msgstr ""
+msgstr "2048"
 
 msgctxt "#30503"
 msgid "Compatibility Settings"
-msgstr ""
+msgstr "Impostazioni di compatibilità"
 
 msgctxt "#30504"
 msgid "Apply compatibility settings per game and per setting. Disable to allow user-selected settings to override them."
-msgstr ""
+msgstr "Applica le impostazioni di compatibilità per singolo gioco e per singola impostazione. Disabilita per permettere alle impostazioni scelte dall'utente di sostituirle."
 
 msgctxt "#30505"
 msgid "Enabled (Recommended)"
-msgstr ""
+msgstr "Abilitato (consigliato)"
 
 msgctxt "#30506"
 msgid "Disabled (Allow Overrides)"
-msgstr ""
+msgstr "Disabilitato (consenti sostituzioni)"
 
 #~ msgctxt "#30000"
 #~ msgid "Settings"
