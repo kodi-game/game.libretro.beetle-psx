@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.beetle-psx\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2019-08-24 22:21i\n"
-"PO-Revision-Date: 2026-12-15 11:51+0000\n"
+"PO-Revision-Date: 2026-12-15 12:21+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-beetle-psx/es_es/>\n"
 "Language: es_es\n"
@@ -255,7 +255,7 @@ msgstr "Sistema"
 
 msgctxt "#30072"
 msgid "Change system and overclocking options."
-msgstr "Cambia las opciones del sistema y de velocidad de procesamiento («overclock»)."
+msgstr "Cambia las opciones del sistema y de velocidad de procesamiento (overclock)."
 
 msgctxt "#30073"
 msgid "Overclock (or underclock) the emulated PSX CPU. Overclocking can eliminate slowdown and improve frame rates in certain games at the expense of increased performance requirements. Note that some games have an internal frame rate limiter and may not benefit from overclocking. May cause certain effects to animate faster than intended in some titles when overclocked."
@@ -279,7 +279,7 @@ msgstr "Reduce todas las operaciones emuladas del GTE (el coprocesador de la CPU
 
 msgctxt "#30078"
 msgid "'Synchronous' mimics original hardware. 'Asynchronous' can reduce stuttering on devices with slow storage. 'Pre-Cache' loads the entire disk image into memory when launching content, which may improve in-game loading times at the cost of an initial delay at startup. 'Pre-Cache' may cause issues on systems with low RAM, and will fall back to 'Synchronous' for physical media. Restart required."
-msgstr "«Sincrónico» simula el hardware original, «Asincrónico» puede reducir los tirones en aquellos dispositivos que tengan un almacenamiento lento y «Precacheado» carga la imagen de disco entera en memoria al ejecutar el contenido, lo que puede mejorar los tiempos de carga del juego a costa de retrasar el arranque inicial. «Precacheado» puede producir problemas en sistemas con poca RAM y recurrirá a «Sincrónico» con soportes físicos. Es necesario reiniciar."
+msgstr "'Sincrónico' simula el hardware original, 'Asincrónico' puede reducir los tirones en aquellos dispositivos que tengan un almacenamiento lento y 'Precacheado' carga la imagen de disco entera en memoria al ejecutar el contenido, lo que puede mejorar los tiempos de carga del juego a costa de retrasar el arranque inicial. 'Precacheado' puede producir problemas en sistemas con poca RAM y recurrirá a 'Sincrónico' con soportes físicos. Es necesario reiniciar."
 
 msgctxt "#30079"
 msgid "Synchronous"
@@ -295,7 +295,7 @@ msgstr "Precacheado"
 
 msgctxt "#30082"
 msgid "Values higher than '2x (Native)' can greatly reduce in-game loading times, but may introduce timing errors. Some games may not function properly above a certain value."
-msgstr "Un valor superior a «2x (nativa)» puede reducir en gran medida los tiempos de carga de los juegos, pero produciendo errores de sincronía. Algunos juegos podrían no funcionar correctamente si este valor es superior a cierta cifra."
+msgstr "Un valor superior a '2x (nativa)' puede reducir en gran medida los tiempos de carga de los juegos, pero produciendo errores de sincronía. Algunos juegos podrían no funcionar correctamente si este valor es superior a cierta cifra."
 
 msgctxt "#30083"
 msgid "2x (Native)"
@@ -351,11 +351,11 @@ msgstr "Cambia las opciones de relación de aspecto, recorte de imagen, filtros 
 
 msgctxt "#30096"
 msgid "Resolutions higher than '1x (Native)' improve fidelity of 3D models at the expense of increased performance requirements. 2D elements are generally unaffected by this setting."
-msgstr "Toda resolución superior a «1x (nativa)» mejorará la fidelidad de los modelos 3D a costa de aumentar los requisitos de rendimiento. Los elementos 2D no suelen verse afectados por este ajuste."
+msgstr "Toda resolución superior a '1x (nativa)' mejorará la fidelidad de los modelos 3D a costa de aumentar los requisitos de rendimiento. Los elementos 2D no suelen verse afectados por este ajuste."
 
 msgctxt "#30097"
 msgid "'1x (Native)' emulates native low resolution dithering used by original hardware to smooth out color banding artifacts visible at native color depth. 'Internal Resolution' scales dithering granularity to the configured internal resolution for cleaner results. Recommended to be disabled when running at 32 bpp color depth. Note: On Vulkan, enabling this will force downsampling to native color depth, while disabling will automatically enable output at higher color depth."
-msgstr "«1x (nativa)» simula el tramado nativo a baja resolución que utilizaba el hardware original para suavizar los defectos de bandas de color visibles en la profundidad de colores nativa. «Resolución interna» cambia la escala del tramado a la resolución interna configurada para producir un resultado más limpio. Se recomienda desactivar esta opción al utilizar una profundidad de colores de 32 bpp. Nota: En Vulkan, activar esta opción forzará la reducción a la profundidad de color nativa, mientras que desactivarla activará automáticamente una salida con mayor profundidad de color."
+msgstr "'1x (nativa)' simula el tramado nativo a baja resolución que utilizaba el hardware original para suavizar los defectos de bandas de color visibles en la profundidad de colores nativa. 'Resolución interna' cambia la escala del tramado a la resolución interna configurada para producir un resultado más limpio. Se recomienda desactivar esta opción al utilizar una profundidad de colores de 32 bpp. Nota: En Vulkan, activar esta opción forzará la reducción a la profundidad de color nativa, mientras que desactivarla activará automáticamente una salida con mayor profundidad de color."
 
 msgctxt "#30098"
 msgid "Internal Resolution"
@@ -379,11 +379,11 @@ msgstr "Forzar barrido entrelazado"
 
 msgctxt "#30103"
 msgid "'Weave' shows both fields on the same frame for full high resolution still image, 'Bob' sacrificies resolution clarity for motion clarity. 'Bob (Offset)' is Bob with the current field doubled into the full surface height with a one-line offset between fields, preserving the libretro output resolution while keeping Bob-style smooth motion. 'FastMAD (Motion Adaptive)' weaves still pixels and vertically-interpolates moving pixels per-pixel, full output height with neither weave's comb on motion nor bob's halved resolution. 'Off' makes the software renderer match the hardware (Vulkan/OpenGL) renderer behaviour by rasterising to all VRAM lines every frame and deferring scanout to the end of the frame, eliminating comb-on-motion in interlaced games. Note: programs that DMA to VRAM during scanout (some demos using >512-line PAL framebuffer-wrap tricks), or that update moving sprites via CPU-to-VRAM image transfers tied to the displayed field (e.g. Pro Pinball), may show stale rows or sprite ghosting under 'Off'; use 'Weave', 'Bob', 'Bob (Offset)', or 'FastMAD' for those."
-msgstr "«Weave» muestra ambos campos en el mismo fotograma para producir imágenes fijas a la resolución máxima, «Bob» sacrifica claridad en la resolución para ganarla en los movimientos. «Bob (compensado)» aplica el desentrelazado Bob duplicando el campo actual a toda la superficie con una compensación de una línea entre campos, lo que preservará la resolución de salida de libretro y conservará el suavizado de movimientos del desentrelazado Bob. «FastMAD (adaptativo a movimientos)» entrelaza los píxeles fijos e interpola los píxeles en movimiento en el eje vertical, ofreciendo una altura de imagen de salida completa sin el efecto peine de Weave ni la pérdida de resolución de Bob. Al desactivar esta opción, el renderizador por software respetará el mismo comportamiento del renderizador por hardware (Vulkan/OpenGL) rasterizando todas las líneas de la VRAM en cada fotograma y aplazando el «scan-out» a que acabe el fotograma, lo que eliminará el efecto de peine en juegos entrelazados. NOTA: aquellos programas que hagan DMA a la VRAM durante el «scan-out» (como ciertas demos que utilizan trucos de ajuste del búfer de fotogramas PAL de más de 512 líneas) o que actualicen sprites en movimiento mediante transferencias de imágenes de la CPU a la VRAM vinculadas al campo mostrado (p. ej.: Pro Pinball) podrían mostrar líneas desactualizadas o sprites fantasma con la opción desactivada; en estos casos, se recomienda utilizar «Weave», «Bob», «Bob (compensado)» o «FastMAD (adaptativo a movimientos)»."
+msgstr "'Weave' muestra ambos campos en el mismo fotograma para producir imágenes fijas a la resolución máxima, 'Bob' sacrifica claridad en la resolución para ganarla en los movimientos. 'Bob (compensado)' aplica el desentrelazado Bob duplicando el campo actual a toda la superficie con una compensación de una línea entre campos, lo que preservará la resolución de salida de libretro y conservará el suavizado de movimientos del desentrelazado Bob. 'FastMAD (adaptativo a movimientos)' entrelaza los píxeles fijos e interpola los píxeles en movimiento en el eje vertical, ofreciendo una altura de imagen de salida completa sin el efecto peine de Weave ni la pérdida de resolución de Bob. Al desactivar esta opción, el renderizador por software respetará el mismo comportamiento del renderizador por hardware (Vulkan/OpenGL) rasterizando todas las líneas de la VRAM en cada fotograma y aplazando el 'scan-out' a que acabe el fotograma, lo que eliminará el efecto de peine en juegos entrelazados. NOTA: aquellos programas que hagan DMA a la VRAM durante el «scan-out» (como ciertas demos que utilizan trucos de ajuste del búfer de fotogramas PAL de más de 512 líneas) o que actualicen sprites en movimiento mediante transferencias de imágenes de la CPU a la VRAM vinculadas al campo mostrado (p. ej.: Pro Pinball) podrían mostrar líneas desactualizadas o sprites fantasma con la opción desactivada; en estos casos, se recomienda utilizar 'Weave', 'Bob', 'Bob (compensado)' o 'FastMAD (adaptativo a movimientos)'."
 
 msgctxt "#30104"
 msgid "Weave"
-msgstr "«Weave»"
+msgstr "Weave"
 
 msgctxt "#30105"
 msgid "Bob"
@@ -411,7 +411,7 @@ msgstr "Debido a la diferencia entre estándares, los juegos PAL suelen parecer 
 
 msgctxt "#30111"
 msgid "This setting is ignored when the Widescreen Mode Hack or Display Full VRAM options are enabled."
-msgstr "Este ajuste será ignorado si se activan las opciones «Hack del modo panorámico» o «Mostrar VRAM completa (depuración)»."
+msgstr "Este ajuste será ignorado si se activan las opciones 'Hack del modo panorámico' o 'Mostrar VRAM completa (depuración)'."
 
 msgctxt "#30112"
 msgid "Corrected"
@@ -463,7 +463,7 @@ msgstr "Desplaza la imagen horizontalmente hacia la derecha (valores positivos) 
 
 msgctxt "#30124"
 msgid "First displayed scan line when running NTSC content. Values greater than zero will reduce the height of output images by cropping pixels from the topmost edge. May be used to counteract letterboxing."
-msgstr "La primera línea de barrido que se mostrará al ejecutar contenidos NTSC. Un valor superior a cero reducirá la altura de las imágenes generadas recortando los píxeles de la parte superior. Puede servir para evitar el efecto «letterboxing»."
+msgstr "La primera línea de barrido que se mostrará al ejecutar contenidos NTSC. Un valor superior a cero reducirá la altura de las imágenes generadas recortando los píxeles de la parte superior. Puede servir para evitar el efecto 'letterboxing'."
 
 msgctxt "#30125"
 msgid "0 (Default)"
@@ -471,7 +471,7 @@ msgstr "0 (por defecto)"
 
 msgctxt "#30126"
 msgid "Last displayed scan line when running NTSC content. Values less than 239 will reduce the height of output images by cropping pixels from the bottommost edge. May be used to counteract letterboxing."
-msgstr "La última línea de barrido que se mostrará al ejecutar contenidos NTSC. Un valor inferior a 239 reducirá la altura de las imágenes generadas recortando los píxeles de la parte inferior. Puede servir para evitar el efecto «letterboxing»."
+msgstr "La última línea de barrido que se mostrará al ejecutar contenidos NTSC. Un valor inferior a 239 reducirá la altura de las imágenes generadas recortando los píxeles de la parte inferior. Puede servir para evitar el efecto 'letterboxing'."
 
 msgctxt "#30127"
 msgid "239 (Default)"
@@ -479,11 +479,11 @@ msgstr "239 (por defecto)"
 
 msgctxt "#30128"
 msgid "First displayed scan line when running PAL content. Values greater than zero will reduce the height of output images by cropping pixels from the topmost edge. May be used to counteract letterboxing."
-msgstr "La primera línea de barrido que se mostrará al ejecutar contenidos PAL. Un valor superior a cero reducirá la altura de las imágenes generadas recortando los píxeles de la parte superior. Puede servir para evitar el efecto «letterboxing»."
+msgstr "La primera línea de barrido que se mostrará al ejecutar contenidos PAL. Un valor superior a cero reducirá la altura de las imágenes generadas recortando los píxeles de la parte superior. Puede servir para evitar el efecto 'letterboxing'."
 
 msgctxt "#30129"
 msgid "Last displayed scan line when running PAL content. Values below 287 will reduce the height of output images by cropping pixels from the bottommost edge. May be used to counteract letterboxing."
-msgstr "La última línea de barrido que se mostrará al ejecutar contenidos PAL. Un valor inferior a 287 reducirá la altura de las imágenes generadas recortando los píxeles de la parte inferior. Puede servir para evitar el efecto «letterboxing»."
+msgstr "La última línea de barrido que se mostrará al ejecutar contenidos PAL. Un valor inferior a 287 reducirá la altura de las imágenes generadas recortando los píxeles de la parte inferior. Puede servir para evitar el efecto 'letterboxing'."
 
 msgctxt "#30130"
 msgid "287 (Default)"
@@ -495,11 +495,11 @@ msgstr "PGXP (Proceso de transformación precisa de geometría)"
 
 msgctxt "#30132"
 msgid "These options control enhancements which can improve graphics compared to the original console. PGXP can get rid of warping textures and Z-fighting issues."
-msgstr "Estas opciones permiten mejorar los gráficos por encima de lo que puede mostrar la consola real, eliminando las distorsiones de texturas y el «Z-fighting» (distorsión entre polígonos)."
+msgstr "Estas opciones permiten mejorar los gráficos por encima de lo que puede mostrar la consola real, eliminando las distorsiones de texturas y el 'Z-fighting' (distorsión entre polígonos)."
 
 msgctxt "#30133"
 msgid "Render 3D objects with subpixel precision, minimizing distortion and jitter of 3D objects seen on original hardware due to the usage of fixed point vertex coordinates. 'Memory Only' mode has minimal compatibility issues and is recommended for general use. 'Memory + CPU (Buggy)' mode can reduce jitter even further but has high performance requirements and may cause various geometry errors."
-msgstr "Renderiza los objetos 3D con precisión subpíxel, minimizando la distorsión y los temblores que mostraban los objetos 3D en el hardware original debido al uso de coordenadas de vértices de coma fija. «Solo en memoria» apenas da problemas de compatibilidad y se recomienda para uso general. «Memoria + CPU (inestable)» puede reducir aún más los temblores, pero tiene unos requisitos de rendimiento elevados y puede provocar fallos en la geometría."
+msgstr "Renderiza los objetos 3D con precisión subpíxel, minimizando la distorsión y los temblores que mostraban los objetos 3D en el hardware original debido al uso de coordenadas de vértices de coma fija. 'Solo en memoria' apenas da problemas de compatibilidad y se recomienda para uso general. 'Memoria + CPU (inestable)' puede reducir aún más los temblores, pero tiene unos requisitos de rendimiento elevados y puede provocar fallos en la geometría."
 
 msgctxt "#30134"
 msgid "Memory Only"
@@ -639,7 +639,7 @@ msgstr "Activa el sistema de Multitap en el puerto 2."
 
 msgctxt "#30168"
 msgid "Use mouse-controlled 'Light Gun' or 'Touchscreen' input when device type is set to 'Guncon/G-Con 45' or 'Justifier'."
-msgstr "Utiliza una entrada de ratón o de pantalla táctil cuando el tipo de dispositivo esté configurado como «Guncon/G-Con 45» o «Justifier»."
+msgstr "Utiliza una entrada de ratón o de pantalla táctil cuando el tipo de dispositivo esté configurado como 'Guncon/G-Con 45' o 'Justifier'."
 
 msgctxt "#30169"
 msgid "Light Gun"
@@ -651,7 +651,7 @@ msgstr "Pantalla táctil"
 
 msgctxt "#30171"
 msgid "Draw a cursor on screen while using the 'Guncon/G-Con 45' and 'Justifier' input device types."
-msgstr "Muestra un cursor en pantalla al utilizar los tipos de dispositivo de entrada «Guncon/G-Con 45» o «Justifier»."
+msgstr "Muestra un cursor en pantalla al utilizar los tipos de dispositivo de entrada 'Guncon/G-Con 45' o 'Justifier'."
 
 msgctxt "#30172"
 msgid "disabled"
@@ -715,11 +715,11 @@ msgstr "El color del punto de mira de la pistola de luz conectada en el puerto 2
 
 msgctxt "#30187"
 msgid "Responsiveness of the 'Mouse' input device type."
-msgstr "La respuesta del dispositivo de entrada «Mouse (ratón)»."
+msgstr "La respuesta del dispositivo de entrada 'Ratón'."
 
 msgctxt "#30188"
 msgid "Left analog stick response type when simulating the 'twist' action of emulated 'neGcon' input devices. Analog stick displacement may be mapped to neGcon rotation angle either linearly, quadratically or cubically. 'Quadratic' allows for greater precision than 'Linear' when making small movements. 'Cubic' further increases small movement precision, but 'exaggerates' larger movements. Note: 'Linear' is only recommended when using racing wheel peripherals. Conventional controllers implement analog input in a manner fundamentally different from the neGcon 'twist' mechanism, such that linear mapping over-amplifies small movements, impairing fine control. In most cases, 'Quadratic' provides the closest approximation of real hardware."
-msgstr "La respuesta del stick analógico izquierdo al simular la acción de torcer un dispositivo de entrada neGcon emulado. El desplazamiento del stick analógico puede ser asignado a la rotación del neGcon de forma lineal, cuadrática o cúbica. «Cuadrática» da una mayor precisión que «Lineal» en movimientos más sutiles. «Cúbica» aumenta más la precisión de los movimientos más sutiles, pero exagera los más largos. Nota: solo se recomienda usar «Lineal» con periféricos tipo volante de carreras. Los mandos convencionales gestionan la entrada analógica de una forma muy distinta al mecanismo de rotación del neGcon de tal forma que la asignación lineal sobreamplifica los movimientos sutiles, lo que afecta al control preciso. En la mayoría de casos, la opción «Cuadrática» produce la mejor aproximación posible al hardware real."
+msgstr "La respuesta del stick analógico izquierdo al simular la acción de torcer un dispositivo de entrada neGcon emulado. El desplazamiento del stick analógico puede ser asignado a la rotación del neGcon de forma lineal, cuadrática o cúbica. 'Cuadrática' da una mayor precisión que 'Lineal' en movimientos más sutiles. 'Cúbica' aumenta más la precisión de los movimientos más sutiles, pero exagera los más largos. Nota: solo se recomienda usar 'Lineal' con periféricos tipo volante de carreras. Los mandos convencionales gestionan la entrada analógica de una forma muy distinta al mecanismo de rotación del neGcon de tal forma que la asignación lineal sobreamplifica los movimientos sutiles, lo que afecta al control preciso. En la mayoría de casos, la opción 'Cuadrática' produce la mejor aproximación posible al hardware real."
 
 msgctxt "#30189"
 msgid "Linear"
@@ -735,7 +735,7 @@ msgstr "Cúbica"
 
 msgctxt "#30192"
 msgid "Left analog stick deadzone when simulating the 'twist' action of emulated 'neGcon' input devices. Used to eliminate controller drift. Note: Most neGcon-compatible titles provide in-game options for setting a 'twist' deadzone value. To avoid loss of precision, the in-game deadzone should *always* be set to zero. Any required adjustments should *only* be applied via this core option. This is particularly important when 'neGcon Twist Response' is set to 'Quadratic' or 'Cubic'."
-msgstr "La zona muerta del stick analógico izquierdo al simular la acción de torcer un dispositivo de entrada neGcon emulado. Sirve para evitar que el mando registre movimientos no realizados. Nota: la mayoría de juegos compatibles con neGcon incluyen opciones dentro del juego para ajustar un valor de zona muerta al torcerlo. Este valor debe configurarse como cero o neutral en todo momento para que no haya una pérdida de precisión. Cualquier ajuste que sea necesario solo debe aplicarse mediante esta opción del núcleo, sobre todo si «Respuesta de giro neGcon» está configurada como «Cuadrática» o «Cúbica»."
+msgstr "La zona muerta del stick analógico izquierdo al simular la acción de torcer un dispositivo de entrada neGcon emulado. Sirve para evitar que el mando registre movimientos no realizados. Nota: la mayoría de juegos compatibles con neGcon incluyen opciones dentro del juego para ajustar un valor de zona muerta al torcerlo. Este valor debe configurarse como cero o neutral en todo momento para que no haya una pérdida de precisión. Cualquier ajuste que sea necesario solo debe aplicarse mediante esta opción del núcleo, sobre todo si 'Respuesta de giro neGcon' está configurada como 'Cuadrática' o 'Cúbica'."
 
 msgctxt "#30193"
 msgid "Memory Card"
@@ -747,7 +747,7 @@ msgstr "Cambia las opciones de las Memory Card virtuales."
 
 msgctxt "#30195"
 msgid "Save data format used for the left memory card slot. 'Mednafen' may be used for compatibility with the stand-alone version of Mednafen. When used with Beetle PSX, Libretro (.srm) and Mednafen (.mcr) saves have internally identical formats and can be converted between one another via renaming. Restart required."
-msgstr "Selecciona el formato de datos guardados que se utilizará en la Memory Card izquierda. «Mednafen» puede mejorar la compatibilidad con la versión independiente de Mednafen. Al utilizar los archivos guardados con Beetle PSX, los archivos de libretro (.srm) y Mednafen (.mcr) son idénticos internamente, así que pueden intercambiarse entre sí modificando sus nombres. Es necesario reiniciar."
+msgstr "Selecciona el formato de datos guardados que se utilizará en la Memory Card izquierda. 'Mednafen' puede mejorar la compatibilidad con la versión independiente de Mednafen. Al utilizar los archivos guardados con Beetle PSX, los archivos de libretro (.srm) y Mednafen (.mcr) son idénticos internamente, así que pueden intercambiarse entre sí modificando sus nombres. Es necesario reiniciar."
 
 msgctxt "#30196"
 msgid "Libretro"
@@ -763,11 +763,11 @@ msgstr "Emula una segunda Memory Card en la ranura derecha. Nota: algunos juegos
 
 msgctxt "#30199"
 msgid "Use shared memory cards instead of separate cards for each content. Note: if 'Memory Card Method' is set to 'Libretro', only memory card slot 2 will be affected. Restart required."
-msgstr "Utiliza Memory Cards compartidas en vez de individuales para cada contenido. Nota: si la opción «Método de guardado de Memory Cards» está configurada en «Libretro», esta opción solo hará efecto a la Memory Card de la ranura 2. Es necesario reiniciar."
+msgstr "Utiliza Memory Cards compartidas en vez de individuales para cada contenido. Nota: si la opción 'Método de guardado de Memory Cards' está configurada en «Libretro», esta opción solo hará efecto a la Memory Card de la ranura 2. Es necesario reiniciar."
 
 msgctxt "#30200"
 msgid "Memory card currently loaded in the left slot. This option will only work if Memory Card Method is set to Mednafen."
-msgstr "La Memory Card que está cargada en la ranura izquierda. Esta opción solo funcionará si la opción «Método de guardado de Memory Cards» está configurada como «Mednafen»."
+msgstr "La Memory Card que está cargada en la ranura izquierda. Esta opción solo funcionará si la opción 'Método de guardado de Memory Cards' está configurada como 'Mednafen'."
 
 msgctxt "#30201"
 msgid "Memory card currently loaded in the right slot. This option will only work if Memory Card Slot 2 is enabled."
@@ -787,7 +787,7 @@ msgstr "Cambia las opciones de precisión de la emulación, las cuales afectan a
 
 msgctxt "#30205"
 msgid "Some games (e.g. Doom, Hexen, Soul Blade, etc.) draw horizontal lines by stretching single-pixel-high triangles across the screen, which are rasterized as a row of pixels on original hardware. This hack detects these small triangles and converts them to quads as required, allowing them to be displayed properly on the hardware renderers and at upscaled internal resolutions. 'Aggressive' is required for some titles (e.g. Dark Forces, Duke Nukem) but may otherwise introduce graphical glitches. Leave at 'Default' if unsure."
-msgstr "Ciertos juegos (Doom, Hexen, Soul Blade, etcétera) dibujan líneas horizontales estirando triángulos de un píxel de altura a lo largo de la pantalla, que luego son rasterizados como una hilera de píxeles en el hardware original. Este hack detecta esos triángulos y los convierte en rectángulos según sea necesario, permitiendo que se muestren correctamente en los renderizadores por hardware y en resoluciones internas superiores a la nativa. La opción «Agresivo» es necesaria en ciertos títulos (p. ej.: Dark Forces, Duke Nukem) pero puede producir defectos visuales en otros. En caso de duda, seleccionar «Por defecto»."
+msgstr "Ciertos juegos (Doom, Hexen, Soul Blade, etcétera) dibujan líneas horizontales estirando triángulos de un píxel de altura a lo largo de la pantalla, que luego son rasterizados como una hilera de píxeles en el hardware original. Este hack detecta esos triángulos y los convierte en rectángulos según sea necesario, permitiendo que se muestren correctamente en los renderizadores por hardware y en resoluciones internas superiores a la nativa. La opción 'Agresivo' es necesaria en ciertos títulos (p. ej.: Dark Forces, Duke Nukem) pero puede producir defectos visuales en otros. En caso de duda, seleccionar 'Por defecto'."
 
 msgctxt "#30206"
 msgid "Default"
@@ -839,7 +839,7 @@ msgstr "Solo DMA (algo más rápida)"
 
 msgctxt "#30218"
 msgid "Cycles the dynarec charges per CPU instruction. '2' is faster, but the emulated CPU appears half-speed to games that pace themselves against it - set '1' for games whose CD streaming stalls or hangs under the dynarec (e.g. Parasite Eve 2). The '1' setting charges memory accesses two cycles and everything else one, close to the real CPU."
-msgstr "Ciclos que el dynarec contabiliza por cada instrucción de la CPU. «2» es más rápido, pero la CPU emulada parece ir a la mitad de velocidad en los juegos que se sincronizan con ella; se recomienda «1» en los juegos cuya lectura continua del CD se atasca o se cuelga con el dynarec (p. ej.: Parasite Eve 2). El ajuste «1» contabiliza dos ciclos por cada acceso a memoria y uno por todo lo demás, algo cercano a la CPU real."
+msgstr "Ciclos que el dynarec contabiliza por cada instrucción de la CPU. '2' es más rápido, pero la CPU emulada parece ir a la mitad de velocidad en los juegos que se sincronizan con ella; se recomienda '1' en los juegos cuya lectura continua del CD se atasca o se cuelga con el dynarec (p. ej.: Parasite Eve 2). El ajuste '1' contabiliza dos ciclos por cada acceso a memoria y uno por todo lo demás, algo cercano a la CPU real."
 
 msgctxt "#30219"
 msgid "2 (Default)"
