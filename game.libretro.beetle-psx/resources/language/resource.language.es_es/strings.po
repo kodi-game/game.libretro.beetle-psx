@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.beetle-psx\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2019-08-24 22:21i\n"
-"PO-Revision-Date: 2026-12-15 12:21+0000\n"
+"PO-Revision-Date: 2026-12-16 21:22+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-beetle-psx/es_es/>\n"
 "Language: es_es\n"
@@ -27,39 +27,39 @@ msgstr "Beetle PSX es el módulo para PlayStation de Beetle, una adaptación de 
 
 msgctxt "#30001"
 msgid "Internal GPU Resolution"
-msgstr "Resolución interna de la GPU"
+msgstr "Resolución Interna de la GPU"
 
 msgctxt "#30002"
 msgid "Dithering Pattern"
-msgstr "Patrón de difuminado"
+msgstr "Patrón de Difuminado"
 
 msgctxt "#30004"
 msgid "Display Internal FPS"
-msgstr "Mostrar FPS internos"
+msgstr "Mostrar FPS Internos"
 
 msgctxt "#30005"
 msgid "Analog Self-Calibration"
-msgstr "Autocalibración analógica"
+msgstr "Autocalibración Analógica"
 
 msgctxt "#30007"
 msgid "DualShock Analog Mode Combo"
-msgstr "Combo de modo analógico DualShock"
+msgstr "Combo de Modo Analógico DualShock"
 
 msgctxt "#30008"
 msgid "DualShock Analog Mode Combo Hold Delay"
-msgstr "Retardo de retención del combo del modo analógico DualShock"
+msgstr "Retardo de Retención del Combo del Modo Analógico DualShock"
 
 msgctxt "#30011"
 msgid "Gun Input Mode"
-msgstr "Modo de entrada de pistola"
+msgstr "Modo de Entrada de Pistola"
 
 msgctxt "#30012"
 msgid "Gun Cursor"
-msgstr "Cursor de pistola"
+msgstr "Cursor de Pistola"
 
 msgctxt "#30015"
 msgid "Mouse Sensitivity"
-msgstr "Sensibilidad del ratón"
+msgstr "Sensibilidad del Ratón"
 
 msgctxt "#30016"
 msgid "neGcon Twist Response"
@@ -71,31 +71,31 @@ msgstr "Zona muerta de giro neGcon"
 
 msgctxt "#30023"
 msgid "PGXP Operation Mode"
-msgstr "Modo de funcionamiento PGXP"
+msgstr "Modo de Funcionamiento PGXP"
 
 msgctxt "#30024"
 msgid "PGXP 2D Geometry Tolerance"
-msgstr "Tolerancia de geometría 2D PGXP"
+msgstr "Tolerancia de Geometría 2D PGXP"
 
 msgctxt "#30025"
 msgid "PGXP Primitive Culling"
-msgstr "Eliminación selectiva de primitivos PGXP"
+msgstr "Eliminación Selectiva de Primitivos PGXP"
 
 msgctxt "#30026"
 msgid "Line-to-Quad Hack"
-msgstr "Hack de línea a cuadrado"
+msgstr "Hack de Línea a Cuadrado"
 
 msgctxt "#30027"
 msgid "Widescreen Mode Hack"
-msgstr "Hack del modo panorámico"
+msgstr "Hack del Modo Panorámico"
 
 msgctxt "#30028"
 msgid "Widescreen Mode Hack Aspect Ratio"
-msgstr "Relación de aspecto del hack del modo panorámico"
+msgstr "Relación de Aspecto del Hack del Modo Panorámico"
 
 msgctxt "#30029"
 msgid "CPU Frequency Scaling (Overclock)"
-msgstr "Escalado de frecuencia de la CPU (overclock)"
+msgstr "Escalado de Frecuencia de la CPU (Overclock)"
 
 msgctxt "#30030"
 msgid "GTE Overclock"
@@ -111,75 +111,75 @@ msgstr "CPU Dynarec"
 
 msgctxt "#30034"
 msgid "Dynarec Code Invalidation"
-msgstr "Invalidación de código del dynarec"
+msgstr "Invalidación de Código del Dynarec"
 
 msgctxt "#30035"
 msgid "Dynarec DMA/GPU/MDEC/Timer Event Cycles"
-msgstr "Ciclos de eventos DMA/GPU/MDEC/Temporizador del dynarec"
+msgstr "Ciclos de Eventos DMA/GPU/MDEC/Temporizador del Dynarec"
 
 msgctxt "#30036"
 msgid "Dynarec SPU Samples"
-msgstr "Muestras de SPU del dynarec"
+msgstr "Muestras de SPU del Dynarec"
 
 msgctxt "#30037"
 msgid "Core-Reported FPS Timing"
-msgstr "Tiempos de FPS informados por el núcleo"
+msgstr "Tiempos de FPS Informados por el Núcleo"
 
 msgctxt "#30039"
 msgid "Crop Overscan"
-msgstr "Recortar overscan"
+msgstr "Recortar Overscan"
 
 msgctxt "#30040"
 msgid "Additional Cropping"
-msgstr "Recorte adicional"
+msgstr "Recorte Adicional"
 
 msgctxt "#30041"
 msgid "Offset Cropped Image"
-msgstr "Desplazar imagen recortada"
+msgstr "Desplazar Imagen Recortada"
 
 msgctxt "#30042"
 msgid "GPU Rasterizer Overclock"
-msgstr "Acelerar el rasterizador de la GPU"
+msgstr "Acelerar el Rasterizador de la GPU"
 
 msgctxt "#30043"
 msgid "Core Aspect Ratio"
-msgstr "Relación de aspecto del núcleo"
+msgstr "Relación de Aspecto del Núcleo"
 
 msgctxt "#30044"
 msgid "Initial Scan Line - NTSC"
-msgstr "Línea de barrido inicial en formato NTSC"
+msgstr "Línea de Barrido Inicial en Formato NTSC"
 
 msgctxt "#30045"
 msgid "Last Scan Line - NTSC"
-msgstr "Línea de barrido final en formato NTSC"
+msgstr "Línea de Barrido Final en Formato NTSC"
 
 msgctxt "#30046"
 msgid "Initial Scan Line - PAL"
-msgstr "Línea de barrido inicial en formato PAL"
+msgstr "Línea de Barrido Inicial en Formato PAL"
 
 msgctxt "#30047"
 msgid "Last Scan Line - PAL"
-msgstr "Línea de barrido final en formato PAL"
+msgstr "Línea de Barrido Final en Formato PAL"
 
 msgctxt "#30049"
 msgid "CD Loading Speed"
-msgstr "Velocidad de lectura del CD"
+msgstr "Velocidad de Lectura del CD"
 
 msgctxt "#30050"
 msgid "DualShock Analog Mode Toggle"
-msgstr "Alternar modo analógico del DualShock"
+msgstr "Alternar Modo Analógico del DualShock"
 
 msgctxt "#30051"
 msgid "Display OSD Messages"
-msgstr "Mostrar mensajes en pantalla"
+msgstr "Mostrar Mensajes en Pantalla"
 
 msgctxt "#30052"
 msgid "Deinterlace Method"
-msgstr "Método de desentrelazado"
+msgstr "Método de Desentrelazado"
 
 msgctxt "#30053"
 msgid "CD Access Method"
-msgstr "Método de acceso al CD"
+msgstr "Método de Acceso al CD"
 
 msgctxt "#30054"
 msgid "Override BIOS"
@@ -187,23 +187,23 @@ msgstr "Reemplazar BIOS"
 
 msgctxt "#30055"
 msgid "Multitap on Port 1"
-msgstr "Multitap del puerto 1"
+msgstr "Multitap del Puerto 1"
 
 msgctxt "#30056"
 msgid "Multitap on Port 2"
-msgstr "Multitap del puerto 2"
+msgstr "Multitap del Puerto 2"
 
 msgctxt "#30057"
 msgid "Gun Crosshair Color: Port 1"
-msgstr "Color de punto de mira de pistola: puerto 1"
+msgstr "Color de Punto de Mira de Pistola: Puerto 1"
 
 msgctxt "#30058"
 msgid "Gun Crosshair Color: Port 2"
-msgstr "Color de punto de mira de pistola: puerto 2"
+msgstr "Color de Punto de Mira de Pistola: Puerto 2"
 
 msgctxt "#30059"
 msgid "Memory Card Method"
-msgstr "Método de guardado de Memory Cards"
+msgstr "Método de Guardado de Memory Cards"
 
 msgctxt "#30060"
 msgid "Memory Card Slot 2"
@@ -211,43 +211,43 @@ msgstr "Ranura para Memory Card 2"
 
 msgctxt "#30061"
 msgid "Shared Memory Cards"
-msgstr "Memory Cards compartidas"
+msgstr "Memory Cards Compartidas"
 
 msgctxt "#30062"
 msgid "Memory Card Slot 1 Index"
-msgstr "Índice de la Memory Card de la ranura 1"
+msgstr "Índice de la Memory Card de la Ranura 1"
 
 msgctxt "#30063"
 msgid "Memory Card Slot 2 Index"
-msgstr "Índice de la Memory Card de la ranura 2"
+msgstr "Índice de la Memory Card de la Ranura 2"
 
 msgctxt "#30064"
 msgid "Frame Duping"
-msgstr "Duplicado de fotogramas"
+msgstr "Duplicado de Fotogramas"
 
 msgctxt "#30065"
 msgid "PAL Video Timing Override"
-msgstr "Anular velocidad de vídeo PAL"
+msgstr "Anular Velocidad de Vídeo PAL"
 
 msgctxt "#30066"
 msgid "System Region"
-msgstr "Región del sistema"
+msgstr "Región del Sistema"
 
 msgctxt "#30067"
 msgid "PGXP Perspective Correct Texturing"
-msgstr "Texturizado con corrección de perspectiva PGXP"
+msgstr "Texturizado con Corrección de Perspectiva PGXP"
 
 msgctxt "#30068"
 msgid "SPU Silent Voice Optimization"
-msgstr "Optimización de voces silenciosas de la SPU"
+msgstr "Optimización de Voces Silenciosas de la SPU"
 
 msgctxt "#30069"
 msgid "Dynarec Cycles Per Instruction"
-msgstr "Ciclos por instrucción del dynarec"
+msgstr "Ciclos por Instrucción del Dynarec"
 
 msgctxt "#30070"
 msgid "Dynarec SP GP Hit RAM Optimization"
-msgstr "Optimización de acceso a RAM de SP/GP del dynarec"
+msgstr "Optimización de Acceso a RAM de SP/GP del Dynarec"
 
 msgctxt "#30071"
 msgid "System"
@@ -263,7 +263,7 @@ msgstr "Aumenta (o disminuye) la velocidad del reloj emulado de la CPU de PSX. U
 
 msgctxt "#30074"
 msgid "100% (Native)"
-msgstr "100 % (nativa)"
+msgstr "100% (Nativa)"
 
 msgctxt "#30075"
 msgid "Enable overclocking of the 2D rasterizer contained within the emulated PSX's GPU. Does not improve 3D rendering, and in general has little effect."
@@ -271,7 +271,7 @@ msgstr "Aumenta la velocidad del rasterizador 2D incluido en la GPU emulada de P
 
 msgctxt "#30076"
 msgid "1x (Native)"
-msgstr "1x (nativa)"
+msgstr "1x (Nativa)"
 
 msgctxt "#30077"
 msgid "Lower all emulated GTE (CPU coprocessor for 3D graphics) operations to a constant one-cycle latency. For games that make heavy use of the GTE, this can greatly improve frame rate and frame time stability."
@@ -295,11 +295,11 @@ msgstr "Precacheado"
 
 msgctxt "#30082"
 msgid "Values higher than '2x (Native)' can greatly reduce in-game loading times, but may introduce timing errors. Some games may not function properly above a certain value."
-msgstr "Un valor superior a '2x (nativa)' puede reducir en gran medida los tiempos de carga de los juegos, pero produciendo errores de sincronía. Algunos juegos podrían no funcionar correctamente si este valor es superior a cierta cifra."
+msgstr "Un valor superior a '2x (Nativa)' puede reducir en gran medida los tiempos de carga de los juegos, pero produciendo errores de sincronía. Algunos juegos podrían no funcionar correctamente si este valor es superior a cierta cifra."
 
 msgctxt "#30083"
 msgid "2x (Native)"
-msgstr "2x (nativa)"
+msgstr "2x (Nativa)"
 
 msgctxt "#30084"
 msgid "Skip the PlayStation BIOS boot animation normally displayed when loading content. Note: Enabling this causes compatibility issues with a number of games (PAL copy protected games, Saga Frontier, etc.)."
@@ -311,11 +311,11 @@ msgstr "Reemplaza la BIOS correspondiente a la región del contenido con una de 
 
 msgctxt "#30086"
 msgid "PSP PS1 BIOS"
-msgstr "BIOS de PS1 usada en PSP"
+msgstr "BIOS de PS1 Usada en PSP"
 
 msgctxt "#30087"
 msgid "PS3 PS1 BIOS"
-msgstr "BIOS de PS1 usada en PS3"
+msgstr "BIOS de PS1 Usada en PS3"
 
 msgctxt "#30088"
 msgid "OpenBIOS"
@@ -351,15 +351,15 @@ msgstr "Cambia las opciones de relación de aspecto, recorte de imagen, filtros 
 
 msgctxt "#30096"
 msgid "Resolutions higher than '1x (Native)' improve fidelity of 3D models at the expense of increased performance requirements. 2D elements are generally unaffected by this setting."
-msgstr "Toda resolución superior a '1x (nativa)' mejorará la fidelidad de los modelos 3D a costa de aumentar los requisitos de rendimiento. Los elementos 2D no suelen verse afectados por este ajuste."
+msgstr "Toda resolución superior a '1x (Nativa)' mejorará la fidelidad de los modelos 3D a costa de aumentar los requisitos de rendimiento. Los elementos 2D no suelen verse afectados por este ajuste."
 
 msgctxt "#30097"
 msgid "'1x (Native)' emulates native low resolution dithering used by original hardware to smooth out color banding artifacts visible at native color depth. 'Internal Resolution' scales dithering granularity to the configured internal resolution for cleaner results. Recommended to be disabled when running at 32 bpp color depth. Note: On Vulkan, enabling this will force downsampling to native color depth, while disabling will automatically enable output at higher color depth."
-msgstr "'1x (nativa)' simula el tramado nativo a baja resolución que utilizaba el hardware original para suavizar los defectos de bandas de color visibles en la profundidad de colores nativa. 'Resolución interna' cambia la escala del tramado a la resolución interna configurada para producir un resultado más limpio. Se recomienda desactivar esta opción al utilizar una profundidad de colores de 32 bpp. Nota: En Vulkan, activar esta opción forzará la reducción a la profundidad de color nativa, mientras que desactivarla activará automáticamente una salida con mayor profundidad de color."
+msgstr "'1x (Nativa)' simula el tramado nativo a baja resolución que utilizaba el hardware original para suavizar los defectos de bandas de color visibles en la profundidad de colores nativa. 'Resolución Interna' cambia la escala del tramado a la resolución interna configurada para producir un resultado más limpio. Se recomienda desactivar esta opción al utilizar una profundidad de colores de 32 bpp. Nota: En Vulkan, activar esta opción forzará la reducción a la profundidad de color nativa, mientras que desactivarla activará automáticamente una salida con mayor profundidad de color."
 
 msgctxt "#30098"
 msgid "Internal Resolution"
-msgstr "Resolución interna"
+msgstr "Resolución Interna"
 
 msgctxt "#30099"
 msgid "Automatic Toggling allows the core to switch between progressive and interlaced rates."
@@ -367,19 +367,19 @@ msgstr "El cambio automático permite que el núcleo cambie entre las señales p
 
 msgctxt "#30100"
 msgid "Automatic Toggling"
-msgstr "Cambiar automáticamente"
+msgstr "Cambiar Automáticamente"
 
 msgctxt "#30101"
 msgid "Force Progressive Rate"
-msgstr "Forzar imagen progresiva"
+msgstr "Forzar Imagen Progresiva"
 
 msgctxt "#30102"
 msgid "Force Interlaced Rate"
-msgstr "Forzar barrido entrelazado"
+msgstr "Forzar Barrido Entrelazado"
 
 msgctxt "#30103"
 msgid "'Weave' shows both fields on the same frame for full high resolution still image, 'Bob' sacrificies resolution clarity for motion clarity. 'Bob (Offset)' is Bob with the current field doubled into the full surface height with a one-line offset between fields, preserving the libretro output resolution while keeping Bob-style smooth motion. 'FastMAD (Motion Adaptive)' weaves still pixels and vertically-interpolates moving pixels per-pixel, full output height with neither weave's comb on motion nor bob's halved resolution. 'Off' makes the software renderer match the hardware (Vulkan/OpenGL) renderer behaviour by rasterising to all VRAM lines every frame and deferring scanout to the end of the frame, eliminating comb-on-motion in interlaced games. Note: programs that DMA to VRAM during scanout (some demos using >512-line PAL framebuffer-wrap tricks), or that update moving sprites via CPU-to-VRAM image transfers tied to the displayed field (e.g. Pro Pinball), may show stale rows or sprite ghosting under 'Off'; use 'Weave', 'Bob', 'Bob (Offset)', or 'FastMAD' for those."
-msgstr "'Weave' muestra ambos campos en el mismo fotograma para producir imágenes fijas a la resolución máxima, 'Bob' sacrifica claridad en la resolución para ganarla en los movimientos. 'Bob (compensado)' aplica el desentrelazado Bob duplicando el campo actual a toda la superficie con una compensación de una línea entre campos, lo que preservará la resolución de salida de libretro y conservará el suavizado de movimientos del desentrelazado Bob. 'FastMAD (adaptativo a movimientos)' entrelaza los píxeles fijos e interpola los píxeles en movimiento en el eje vertical, ofreciendo una altura de imagen de salida completa sin el efecto peine de Weave ni la pérdida de resolución de Bob. Al desactivar esta opción, el renderizador por software respetará el mismo comportamiento del renderizador por hardware (Vulkan/OpenGL) rasterizando todas las líneas de la VRAM en cada fotograma y aplazando el 'scan-out' a que acabe el fotograma, lo que eliminará el efecto de peine en juegos entrelazados. NOTA: aquellos programas que hagan DMA a la VRAM durante el «scan-out» (como ciertas demos que utilizan trucos de ajuste del búfer de fotogramas PAL de más de 512 líneas) o que actualicen sprites en movimiento mediante transferencias de imágenes de la CPU a la VRAM vinculadas al campo mostrado (p. ej.: Pro Pinball) podrían mostrar líneas desactualizadas o sprites fantasma con la opción desactivada; en estos casos, se recomienda utilizar 'Weave', 'Bob', 'Bob (compensado)' o 'FastMAD (adaptativo a movimientos)'."
+msgstr "'Weave' muestra ambos campos en el mismo fotograma para producir imágenes fijas a la resolución máxima, 'Bob' sacrifica claridad en la resolución para ganarla en los movimientos. 'Bob (Compensado)' aplica el desentrelazado Bob duplicando el campo actual a toda la superficie con una compensación de una línea entre campos, lo que preservará la resolución de salida de libretro y conservará el suavizado de movimientos del desentrelazado Bob. 'FastMAD (Adaptativo a Movimientos)' entrelaza los píxeles fijos e interpola los píxeles en movimiento en el eje vertical, ofreciendo una altura de imagen de salida completa sin el efecto peine de Weave ni la pérdida de resolución de Bob. Al desactivar esta opción, el renderizador por software respetará el mismo comportamiento del renderizador por hardware (Vulkan/OpenGL) rasterizando todas las líneas de la VRAM en cada fotograma y aplazando el 'scan-out' a que acabe el fotograma, lo que eliminará el efecto de peine en juegos entrelazados. NOTA: aquellos programas que hagan DMA a la VRAM durante el 'scan-out' (como ciertas demos que utilizan trucos de ajuste del búfer de fotogramas PAL de más de 512 líneas) o que actualicen sprites en movimiento mediante transferencias de imágenes de la CPU a la VRAM vinculadas al campo mostrado (p. ej.: Pro Pinball) podrían mostrar líneas desactualizadas o sprites fantasma con la opción desactivada; en estos casos, se recomienda utilizar 'Weave', 'Bob', 'Bob (Compensado)' o 'FastMAD (Adaptativo a Movimientos)'."
 
 msgctxt "#30104"
 msgid "Weave"
@@ -391,15 +391,15 @@ msgstr "Bob"
 
 msgctxt "#30106"
 msgid "Bob (Offset)"
-msgstr "Bob (compensado)"
+msgstr "Bob (Compensado)"
 
 msgctxt "#30107"
 msgid "FastMAD (Motion Adaptive)"
-msgstr "FastMAD (adaptativo a movimientos)"
+msgstr "FastMAD (Adaptativo a Movimientos)"
 
 msgctxt "#30108"
 msgid "Off"
-msgstr "Desactivado"
+msgstr "Apagado"
 
 msgctxt "#30109"
 msgid "Repeat the previous frame if the core has nothing new to display."
@@ -411,7 +411,7 @@ msgstr "Debido a la diferencia entre estándares, los juegos PAL suelen parecer 
 
 msgctxt "#30111"
 msgid "This setting is ignored when the Widescreen Mode Hack or Display Full VRAM options are enabled."
-msgstr "Este ajuste será ignorado si se activan las opciones 'Hack del modo panorámico' o 'Mostrar VRAM completa (depuración)'."
+msgstr "Este ajuste será ignorado si se activan las opciones Hack del Modo Panorámico o Mostrar VRAM Completa (Depuración)."
 
 msgctxt "#30112"
 msgid "Corrected"
@@ -463,51 +463,51 @@ msgstr "Desplaza la imagen horizontalmente hacia la derecha (valores positivos) 
 
 msgctxt "#30124"
 msgid "First displayed scan line when running NTSC content. Values greater than zero will reduce the height of output images by cropping pixels from the topmost edge. May be used to counteract letterboxing."
-msgstr "La primera línea de barrido que se mostrará al ejecutar contenidos NTSC. Un valor superior a cero reducirá la altura de las imágenes generadas recortando los píxeles de la parte superior. Puede servir para evitar el efecto 'letterboxing'."
+msgstr "La primera línea de barrido que se mostrará al ejecutar contenidos NTSC. Un valor superior a cero reducirá la altura de las imágenes generadas recortando los píxeles de la parte superior. Puede servir para evitar el efecto letterboxing."
 
 msgctxt "#30125"
 msgid "0 (Default)"
-msgstr "0 (por defecto)"
+msgstr "0 (Por defecto)"
 
 msgctxt "#30126"
 msgid "Last displayed scan line when running NTSC content. Values less than 239 will reduce the height of output images by cropping pixels from the bottommost edge. May be used to counteract letterboxing."
-msgstr "La última línea de barrido que se mostrará al ejecutar contenidos NTSC. Un valor inferior a 239 reducirá la altura de las imágenes generadas recortando los píxeles de la parte inferior. Puede servir para evitar el efecto 'letterboxing'."
+msgstr "La última línea de barrido que se mostrará al ejecutar contenidos NTSC. Un valor inferior a 239 reducirá la altura de las imágenes generadas recortando los píxeles de la parte inferior. Puede servir para evitar el efecto letterboxing."
 
 msgctxt "#30127"
 msgid "239 (Default)"
-msgstr "239 (por defecto)"
+msgstr "239 (Por defecto)"
 
 msgctxt "#30128"
 msgid "First displayed scan line when running PAL content. Values greater than zero will reduce the height of output images by cropping pixels from the topmost edge. May be used to counteract letterboxing."
-msgstr "La primera línea de barrido que se mostrará al ejecutar contenidos PAL. Un valor superior a cero reducirá la altura de las imágenes generadas recortando los píxeles de la parte superior. Puede servir para evitar el efecto 'letterboxing'."
+msgstr "La primera línea de barrido que se mostrará al ejecutar contenidos PAL. Un valor superior a cero reducirá la altura de las imágenes generadas recortando los píxeles de la parte superior. Puede servir para evitar el efecto letterboxing."
 
 msgctxt "#30129"
 msgid "Last displayed scan line when running PAL content. Values below 287 will reduce the height of output images by cropping pixels from the bottommost edge. May be used to counteract letterboxing."
-msgstr "La última línea de barrido que se mostrará al ejecutar contenidos PAL. Un valor inferior a 287 reducirá la altura de las imágenes generadas recortando los píxeles de la parte inferior. Puede servir para evitar el efecto 'letterboxing'."
+msgstr "La última línea de barrido que se mostrará al ejecutar contenidos PAL. Un valor inferior a 287 reducirá la altura de las imágenes generadas recortando los píxeles de la parte inferior. Puede servir para evitar el efecto letterboxing."
 
 msgctxt "#30130"
 msgid "287 (Default)"
-msgstr "287 (por defecto)"
+msgstr "287 (Por defecto)"
 
 msgctxt "#30131"
 msgid "PGXP (Precision Geometry Transform Pipeline)"
-msgstr "PGXP (Proceso de transformación precisa de geometría)"
+msgstr "PGXP (Proceso de Transformación Precisa de Geometría)"
 
 msgctxt "#30132"
 msgid "These options control enhancements which can improve graphics compared to the original console. PGXP can get rid of warping textures and Z-fighting issues."
-msgstr "Estas opciones permiten mejorar los gráficos por encima de lo que puede mostrar la consola real, eliminando las distorsiones de texturas y el 'Z-fighting' (distorsión entre polígonos)."
+msgstr "Estas opciones permiten mejorar los gráficos por encima de lo que puede mostrar la consola real, eliminando las distorsiones de texturas y el Z-fighting (distorsión entre polígonos)."
 
 msgctxt "#30133"
 msgid "Render 3D objects with subpixel precision, minimizing distortion and jitter of 3D objects seen on original hardware due to the usage of fixed point vertex coordinates. 'Memory Only' mode has minimal compatibility issues and is recommended for general use. 'Memory + CPU (Buggy)' mode can reduce jitter even further but has high performance requirements and may cause various geometry errors."
-msgstr "Renderiza los objetos 3D con precisión subpíxel, minimizando la distorsión y los temblores que mostraban los objetos 3D en el hardware original debido al uso de coordenadas de vértices de coma fija. 'Solo en memoria' apenas da problemas de compatibilidad y se recomienda para uso general. 'Memoria + CPU (inestable)' puede reducir aún más los temblores, pero tiene unos requisitos de rendimiento elevados y puede provocar fallos en la geometría."
+msgstr "Renderiza los objetos 3D con precisión subpíxel, minimizando la distorsión y los temblores que mostraban los objetos 3D en el hardware original debido al uso de coordenadas de vértices de coma fija. 'Solo en Memoria' apenas da problemas de compatibilidad y se recomienda para uso general. 'Memoria + CPU (Inestable)' puede reducir aún más los temblores, pero tiene unos requisitos de rendimiento elevados y puede provocar fallos en la geometría."
 
 msgctxt "#30134"
 msgid "Memory Only"
-msgstr "Solo en memoria"
+msgstr "Solo en Memoria"
 
 msgctxt "#30135"
 msgid "Memory + CPU (Buggy)"
-msgstr "Memoria + CPU (inestable)"
+msgstr "Memoria + CPU (Inestable)"
 
 msgctxt "#30136"
 msgid "Hide more glaring errors in PGXP operations: the value specifies the tolerance in which PGXP values will be kept in case of geometries without proper depth information."
@@ -519,11 +519,11 @@ msgstr "Utiliza la implementación de NCLIP del PGXP. Mejora el aspecto visual t
 
 msgctxt "#30138"
 msgid "Replace native PSX affine texture mapping with perspective correct texture mapping. Eliminates position-dependent distortion and warping of textures, resulting in properly aligned textures. This option is applied only when PGXP Operation Mode is enabled. Supported by the hardware renderers and the software renderer."
-msgstr "Sustituye el mapeado de texturas afín nativo de PSX con un mapeado de texturas fiel a la perspectiva. Elimina las distorsiones posicionales y la deformación de texturas, produciendo texturas correctamente alineadas. Solo se aplicará cuando se active el modo de operación del PGXP. Compatible con los renderizadores por hardware y software."
+msgstr "Sustituye el mapeado de texturas afín nativo de PSX con un mapeado de texturas fiel a la perspectiva. Elimina las distorsiones posicionales y la deformación de texturas, produciendo texturas correctamente alineadas. Solo se aplicará cuando se active el Modo de Funcionamiento PGXP. Compatible con los renderizadores por hardware y software."
 
 msgctxt "#30139"
 msgid "On-Screen Display"
-msgstr "Presentación en pantalla"
+msgstr "Presentación en Pantalla"
 
 msgctxt "#30140"
 msgid "Change notifications being shown on-screen."
@@ -607,27 +607,27 @@ msgstr "El tiempo que se deben mantener pulsados los botones de la combinación 
 
 msgctxt "#30160"
 msgid "0 Second Delay"
-msgstr "Espera de 0 segundos"
+msgstr "Espera de 0 Segundos"
 
 msgctxt "#30161"
 msgid "1 Second Delay"
-msgstr "Espera de 1 segundo"
+msgstr "Espera de 1 Segundo"
 
 msgctxt "#30162"
 msgid "2 Second Delay"
-msgstr "Espera de 2 segundos"
+msgstr "Espera de 2 Segundos"
 
 msgctxt "#30163"
 msgid "3 Second Delay"
-msgstr "Espera de 3 segundos"
+msgstr "Espera de 3 Segundos"
 
 msgctxt "#30164"
 msgid "4 Second Delay"
-msgstr "Espera de 4 segundos"
+msgstr "Espera de 4 Segundos"
 
 msgctxt "#30165"
 msgid "5 Second Delay"
-msgstr "Espera de 5 segundos"
+msgstr "Espera de 5 Segundos"
 
 msgctxt "#30166"
 msgid "Enable multitap functionality on port 1."
@@ -643,7 +643,7 @@ msgstr "Utiliza una entrada de ratón o de pantalla táctil cuando el tipo de di
 
 msgctxt "#30169"
 msgid "Light Gun"
-msgstr "Pistola de luz"
+msgstr "Pistola de Luz"
 
 msgctxt "#30170"
 msgid "Touchscreen"
@@ -715,7 +715,7 @@ msgstr "El color del punto de mira de la pistola de luz conectada en el puerto 2
 
 msgctxt "#30187"
 msgid "Responsiveness of the 'Mouse' input device type."
-msgstr "La respuesta del dispositivo de entrada 'Ratón'."
+msgstr "La respuesta del dispositivo de entrada 'Mouse (ratón)'."
 
 msgctxt "#30188"
 msgid "Left analog stick response type when simulating the 'twist' action of emulated 'neGcon' input devices. Analog stick displacement may be mapped to neGcon rotation angle either linearly, quadratically or cubically. 'Quadratic' allows for greater precision than 'Linear' when making small movements. 'Cubic' further increases small movement precision, but 'exaggerates' larger movements. Note: 'Linear' is only recommended when using racing wheel peripherals. Conventional controllers implement analog input in a manner fundamentally different from the neGcon 'twist' mechanism, such that linear mapping over-amplifies small movements, impairing fine control. In most cases, 'Quadratic' provides the closest approximation of real hardware."
@@ -763,23 +763,23 @@ msgstr "Emula una segunda Memory Card en la ranura derecha. Nota: algunos juegos
 
 msgctxt "#30199"
 msgid "Use shared memory cards instead of separate cards for each content. Note: if 'Memory Card Method' is set to 'Libretro', only memory card slot 2 will be affected. Restart required."
-msgstr "Utiliza Memory Cards compartidas en vez de individuales para cada contenido. Nota: si la opción 'Método de guardado de Memory Cards' está configurada en «Libretro», esta opción solo hará efecto a la Memory Card de la ranura 2. Es necesario reiniciar."
+msgstr "Utiliza Memory Cards compartidas en vez de individuales para cada contenido. Nota: si la opción 'Método de Guardado de Memory Cards' está configurada en 'Libretro', esta opción solo hará efecto a la Memory Card de la ranura 2. Es necesario reiniciar."
 
 msgctxt "#30200"
 msgid "Memory card currently loaded in the left slot. This option will only work if Memory Card Method is set to Mednafen."
-msgstr "La Memory Card que está cargada en la ranura izquierda. Esta opción solo funcionará si la opción 'Método de guardado de Memory Cards' está configurada como 'Mednafen'."
+msgstr "La Memory Card que está cargada en la ranura izquierda. Esta opción solo funcionará si la opción Método de Guardado de Memory Cards está configurada como Mednafen."
 
 msgctxt "#30201"
 msgid "Memory card currently loaded in the right slot. This option will only work if Memory Card Slot 2 is enabled."
-msgstr "La Memory Card que está cargada en la ranura derecha. Solo funcionará si la ranura para Memory Card 2 está activada."
+msgstr "La Memory Card que está cargada en la ranura derecha. Solo funcionará si la Ranura para Memory Card 2 está activada."
 
 msgctxt "#30202"
 msgid "1 (Default)"
-msgstr "1 (por defecto)"
+msgstr "1 (Por defecto)"
 
 msgctxt "#30203"
 msgid "Emulation Hacks"
-msgstr "Arreglos de emulación"
+msgstr "Arreglos de Emulación"
 
 msgctxt "#30204"
 msgid "Change emulation accuracy settings affecting low-level performance and compatibility."
@@ -803,11 +803,11 @@ msgstr "Renderiza los contenidos 3D en formato anamórfico y hace que el framebu
 
 msgctxt "#30209"
 msgid "Aspect ratio to be used by the Widescreen Mode Hack."
-msgstr "Indica la relación de aspecto usada por el hack del modo panorámico."
+msgstr "Indica la relación de aspecto usada por el Hack del Modo Panorámico."
 
 msgctxt "#30210"
 msgid "Skip the per-sample processing of voices whose envelope has fully released. Audio output is identical; the optimization automatically disables itself while the SPU IRQ is in use. Saves roughly 5-10% of frame time. Disable for fully accurate SPU register state."
-msgstr "Omite el procesamiento por muestra de las voces cuya envolvente se ha liberado por completo. La salida de audio es idéntica; la optimización se desactiva automáticamente mientras se usa la IRQ de la SPU. Ahorra aproximadamente entre un 5 y un 10 % del tiempo de fotograma. Desactivarla permite obtener un estado de los registros de la SPU totalmente preciso."
+msgstr "Omite el procesamiento por muestra de las voces cuya envolvente se ha liberado por completo. La salida de audio es idéntica; la optimización se desactiva automáticamente mientras se usa la IRQ de la SPU. Ahorra aproximadamente entre un 5 y un 10% del tiempo de fotograma. Desactivarla permite obtener un estado de los registros de la SPU totalmente preciso."
 
 msgctxt "#30211"
 msgid "Dynamically recompile CPU instructions to native instructions. Much faster than interpreter, but CPU timing is less accurate, and may have bugs."
@@ -815,15 +815,15 @@ msgstr "Recompila de forma dinámica las instrucciones de la CPU a instrucciones
 
 msgctxt "#30212"
 msgid "Disabled (Beetle Interpreter)"
-msgstr "Desactivada (intérprete Beetle)"
+msgstr "Desactivada (Intérprete Beetle)"
 
 msgctxt "#30213"
 msgid "Max Performance"
-msgstr "Máximo rendimiento"
+msgstr "Máximo Rendimiento"
 
 msgctxt "#30214"
 msgid "Lightrec Interpreter"
-msgstr "Intérprete lightrec"
+msgstr "Intérprete Lightrec"
 
 msgctxt "#30215"
 msgid "Some games require 'Full' invalidation, some require 'DMA Only'."
@@ -835,7 +835,7 @@ msgstr "Completa"
 
 msgctxt "#30217"
 msgid "DMA Only (Slightly Faster)"
-msgstr "Solo DMA (algo más rápida)"
+msgstr "Solo DMA (Algo Más Rápida)"
 
 msgctxt "#30218"
 msgid "Cycles the dynarec charges per CPU instruction. '2' is faster, but the emulated CPU appears half-speed to games that pace themselves against it - set '1' for games whose CD streaming stalls or hangs under the dynarec (e.g. Parasite Eve 2). The '1' setting charges memory accesses two cycles and everything else one, close to the real CPU."
@@ -843,11 +843,11 @@ msgstr "Ciclos que el dynarec contabiliza por cada instrucción de la CPU. '2' e
 
 msgctxt "#30219"
 msgid "2 (Default)"
-msgstr "2 (por defecto)"
+msgstr "2 (Por defecto)"
 
 msgctxt "#30220"
 msgid "1 (Accurate, Fixes Parasite Eve 2 etc.)"
-msgstr "1 (preciso, corrige Parasite Eve 2, etc.)"
+msgstr "1 (Preciso, corrige Parasite Eve 2, etc.)"
 
 msgctxt "#30221"
 msgid "Max cycles run by CPU before a GPU/DMA/MDEC/Timer Update is checked, higher number will be faster, has much less impact on beetle interpreter than dynarec."
@@ -855,7 +855,7 @@ msgstr "Indica el número máximo de ciclos que debe ejecutar la CPU antes de co
 
 msgctxt "#30222"
 msgid "128 (Default)"
-msgstr "128 (por defecto)"
+msgstr "128 (Por defecto)"
 
 msgctxt "#30223"
 msgid "Max SPU samples to run before a SPU Update is checked, higher number will be faster, but will cause sound glitches in some games with anything other than 1."
@@ -1979,7 +1979,7 @@ msgstr "2048"
 
 msgctxt "#30503"
 msgid "Compatibility Settings"
-msgstr "Ajustes de compatibilidad"
+msgstr "Ajustes de Compatibilidad"
 
 msgctxt "#30504"
 msgid "Apply compatibility settings per game and per setting. Disable to allow user-selected settings to override them."
@@ -1987,11 +1987,11 @@ msgstr "Aplica ajustes de compatibilidad por juego y por ajuste. Al desactivarla
 
 msgctxt "#30505"
 msgid "Enabled (Recommended)"
-msgstr "Activado (recomendado)"
+msgstr "Activado (Recomendado)"
 
 msgctxt "#30506"
 msgid "Disabled (Allow Overrides)"
-msgstr "Desactivado (permitir anulaciones)"
+msgstr "Desactivado (Permitir Anulaciones)"
 
 #~ msgctxt "#30003"
 #~ msgid "Frame Duping (Speedup)"
